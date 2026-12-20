@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkillSignal: Job Market Intelligence</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+  <p class="brand">SkillSignal</p>
+  <h1>Tick what you know. See which jobs open up.</h1>
+  <div id="chips" role="group" aria-label="Your skills"></div>
+  <p id="verdict" aria-live="polite"></p>
+</header>
+<main>
+  <div class="filters">
+    <label>City <select id="city"></select></label>
+    <label>Role <select id="role"></select></label>
+    <span id="count"></span>
+  </div>
+  <section><h2>Skills employers ask for</h2><div id="skills"></div></section>
+  <section><h2>Median salary by role (₹ lakh a year)</h2><div id="salary"></div></section>
+  <section><h2>Your next skill to learn</h2><p id="next"></p></section>
+  <section><h2>Openings by city</h2><div id="cities"></div></section>
+  <section class="wide"><h2>Postings per month (all jobs)</h2><div id="trend"></div></section>
+</main>
+<footer>Sample data is synthetic unless you replaced data/raw/jobs.csv with real postings.</footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

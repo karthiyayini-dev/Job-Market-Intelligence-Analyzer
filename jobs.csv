@@ -1,0 +1,1201 @@
+title,company,city,skills,salary_lpa,experience,posted_date
+Data Analyst,Company 9,Delhi NCR,"Statistics, Python, Excel",4.7,1,2026-10-07
+Data Analyst,Company 33,Mumbai,"Power BI, SQL, Tableau, Statistics, Python",4.5,1,2026-04-12
+BI Developer,Company 45,Pune,"Power BI, DAX, Tableau, SQL",6.8,1,2026-03-21
+Data Scientist,Company 55,Hyderabad,"Python, Deep Learning, Statistics, Pandas",14.5,3,2026-01-23
+Data Engineer,Company 37,Chennai,"SQL, AWS, Docker, Spark, Python",13.6,3,2026-01-24
+Data Scientist,Company 30,Delhi NCR,"Python, SQL, Deep Learning, Pandas",13.3,2,2026-03-25
+ML Engineer,Company 35,Delhi NCR,"Machine Learning, Deep Learning, Python, AWS",9.9,1,2026-08-25
+Data Engineer,Company 54,Bengaluru,"Docker, ETL, Python, Spark",11.5,3,2026-01-17
+ML Engineer,Company 14,Delhi NCR,"Deep Learning, Python, Machine Learning, Git",15.2,3,2026-11-26
+Data Engineer,Company 48,Mumbai,"Spark, Python, ETL",10.6,2,2026-10-26
+Data Engineer,Company 56,Bengaluru,"Python, Docker, AWS, SQL",6.3,0,2026-03-23
+Data Engineer,Company 36,Bengaluru,"SQL, AWS, ETL, Spark, Python",11.5,2,2026-02-28
+BI Developer,Company 11,Pune,"ETL, Tableau, SQL, Power BI",9.7,4,2026-05-15
+BI Developer,Company 10,Hyderabad,"Excel, SQL, Tableau",7.9,1,2026-10-04
+BI Developer,Company 8,Hyderabad,"Excel, Tableau, DAX",6.5,0,2026-06-07
+Data Scientist,Company 47,Pune,"SQL, Pandas, Python",8.7,0,2026-09-30
+Data Scientist,Company 34,Mumbai,"Deep Learning, Statistics, SQL",11.6,2,2026-04-19
+BI Developer,Company 58,Mumbai,"ETL, Power BI, Tableau, Excel, DAX",12.9,5,2026-05-07
+Data Scientist,Company 1,Bengaluru,"Machine Learning, Python, SQL",10.6,1,2026-01-31
+Data Scientist,Company 18,Delhi NCR,"Python, Machine Learning, Deep Learning",9.9,1,2026-10-04
+Data Scientist,Company 13,Bengaluru,"Pandas, Deep Learning, Statistics, Python, SQL",13.8,4,2026-08-09
+ML Engineer,Company 4,Pune,"Docker, Git, Python, Deep Learning",9.3,0,2026-02-25
+Data Scientist,Company 28,Chennai,"SQL, Pandas, Statistics",9.2,1,2026-05-08
+Data Analyst,Company 6,Chennai,"Tableau, SQL, Statistics, Python",3.8,0,2026-09-06
+Data Engineer,Company 1,Pune,"AWS, SQL, Python",13.4,4,2026-08-21
+ML Engineer,Company 19,Chennai,"Git, AWS, Docker, Python",12.6,1,2026-10-24
+BI Developer,Company 38,Pune,"ETL, Tableau, SQL",5.7,0,2026-09-29
+Data Scientist,Company 39,Bengaluru,"Pandas, Python, SQL",8.4,0,2026-05-01
+Data Engineer,Company 27,Delhi NCR,"ETL, Python, SQL",7.4,0,2026-09-25
+ML Engineer,Company 9,Delhi NCR,"Machine Learning, Deep Learning, Git, Docker",18.3,4,2026-08-23
+ML Engineer,Company 35,Chennai,"Python, Docker, Git",8.6,0,2026-03-09
+ML Engineer,Company 29,Mumbai,"Machine Learning, Deep Learning, AWS",11.6,1,2026-11-10
+BI Developer,Company 57,Chennai,"ETL, Excel, Tableau",5.3,0,2026-02-24
+BI Developer,Company 14,Delhi NCR,"Tableau, ETL, Power BI",10.6,3,2026-05-16
+BI Developer,Company 54,Hyderabad,"Tableau, SQL, Excel, ETL",9.8,4,2026-06-20
+Data Scientist,Company 8,Bengaluru,"Machine Learning, SQL, Statistics, Deep Learning, Pandas",9.1,0,2026-03-18
+BI Developer,Company 9,Bengaluru,"Tableau, Excel, Power BI",10.9,4,2026-01-21
+ML Engineer,Company 50,Mumbai,"Git, Machine Learning, Python",17.3,3,2026-07-28
+BI Developer,Company 12,Delhi NCR,"Power BI, ETL, Excel, SQL, DAX",6.6,0,2026-07-30
+Data Scientist,Company 15,Chennai,"SQL, Python, Statistics, Pandas",20.0,5,2026-08-24
+ML Engineer,Company 26,Hyderabad,"Machine Learning, Git, Python, Deep Learning",10.0,1,2026-02-05
+ML Engineer,Company 2,Bengaluru,"Git, AWS, Docker, Deep Learning",17.2,3,2026-05-14
+Data Scientist,Company 47,Hyderabad,"Machine Learning, Python, Pandas, Deep Learning, SQL",13.7,3,2026-09-19
+Data Analyst,Company 1,Mumbai,"Tableau, Excel, Python, SQL",10.0,4,2026-10-03
+Data Scientist,Company 43,Bengaluru,"Statistics, Python, Machine Learning, Deep Learning",15.0,3,2026-06-03
+BI Developer,Company 36,Chennai,"ETL, DAX, Tableau, Power BI",7.8,2,2026-07-14
+Data Scientist,Company 19,Chennai,"Pandas, Machine Learning, Statistics, Deep Learning, Python",11.7,2,2026-10-24
+BI Developer,Company 51,Delhi NCR,"Tableau, DAX, Excel, Power BI, SQL",11.6,5,2026-02-13
+ML Engineer,Company 15,Chennai,"Git, AWS, Deep Learning, Python, Docker",11.5,2,2026-01-24
+Data Scientist,Company 46,Delhi NCR,"Pandas, Python, Statistics, SQL",9.5,1,2026-07-24
+Data Scientist,Company 15,Chennai,"Deep Learning, Python, Pandas",17.7,4,2026-09-23
+Data Engineer,Company 9,Pune,"ETL, Python, SQL",17.3,5,2026-10-14
+BI Developer,Company 58,Chennai,"DAX, Excel, ETL, Tableau",14.2,5,2026-09-01
+Data Engineer,Company 18,Pune,"Python, Spark, AWS, ETL",7.7,1,2026-05-27
+Data Scientist,Company 15,Pune,"Machine Learning, Deep Learning, Python, Statistics",10.6,1,2026-04-20
+Data Analyst,Company 14,Pune,"Power BI, Python, Statistics, Excel",4.1,0,2026-10-27
+Data Analyst,Company 55,Pune,"Power BI, Statistics, SQL, Excel, Python",8.8,4,2026-10-07
+BI Developer,Company 32,Bengaluru,"DAX, Power BI, Tableau",11.2,4,2026-07-27
+Data Scientist,Company 6,Delhi NCR,"SQL, Pandas, Python, Deep Learning",7.7,0,2026-08-25
+Data Scientist,Company 30,Hyderabad,"Machine Learning, Statistics, Deep Learning",9.4,1,2026-07-14
+ML Engineer,Company 23,Chennai,"Deep Learning, Python, Docker, AWS",9.1,0,2026-11-30
+Data Analyst,Company 16,Chennai,"Excel, Statistics, SQL",5.4,1,2026-02-28
+BI Developer,Company 39,Mumbai,"DAX, Tableau, Excel",8.4,1,2026-02-28
+Data Scientist,Company 26,Delhi NCR,"Python, Pandas, Deep Learning, SQL",14.4,4,2026-10-31
+Data Scientist,Company 23,Mumbai,"Deep Learning, Machine Learning, Python",7.7,0,2026-07-09
+Data Analyst,Company 28,Hyderabad,"Statistics, Python, SQL, Excel, Tableau",4.5,0,2026-08-24
+Data Scientist,Company 30,Pune,"SQL, Pandas, Machine Learning, Statistics",20.0,5,2026-10-31
+ML Engineer,Company 49,Pune,"Machine Learning, Python, Deep Learning, Git",11.1,1,2026-07-14
+ML Engineer,Company 14,Hyderabad,"Docker, Deep Learning, Machine Learning",21.7,5,2026-06-24
+ML Engineer,Company 16,Delhi NCR,"Git, Deep Learning, Python, AWS, Docker",8.3,0,2026-10-12
+Data Scientist,Company 15,Pune,"Statistics, Deep Learning, Pandas, Python, Machine Learning",12.7,2,2026-06-06
+BI Developer,Company 23,Delhi NCR,"DAX, Excel, Tableau, Power BI",10.0,3,2026-06-06
+ML Engineer,Company 48,Mumbai,"Python, Machine Learning, Deep Learning",9.9,0,2026-04-05
+Data Scientist,Company 7,Chennai,"Deep Learning, Statistics, Machine Learning",11.1,2,2026-07-04
+Data Scientist,Company 4,Mumbai,"Python, Pandas, SQL, Statistics",7.3,0,2026-03-06
+Data Engineer,Company 31,Pune,"SQL, ETL, Spark",15.5,5,2026-01-27
+ML Engineer,Company 37,Delhi NCR,"Python, Git, Docker, Machine Learning",9.2,0,2026-03-19
+Data Scientist,Company 50,Mumbai,"Machine Learning, Python, SQL, Pandas, Statistics",9.5,1,2026-08-15
+ML Engineer,Company 41,Chennai,"Docker, Deep Learning, Python, AWS, Git",10.0,1,2026-02-11
+Data Scientist,Company 1,Pune,"SQL, Pandas, Python",9.8,1,2026-11-01
+Data Engineer,Company 45,Pune,"SQL, Python, Spark, AWS",9.3,2,2026-04-30
+ML Engineer,Company 59,Hyderabad,"AWS, Machine Learning, Docker, Python, Deep Learning",12.0,1,2026-02-06
+Data Analyst,Company 8,Pune,"Python, Tableau, Statistics",10.5,5,2026-07-26
+ML Engineer,Company 48,Hyderabad,"AWS, Docker, Git, Python, Deep Learning",18.1,4,2026-01-14
+Data Analyst,Company 37,Bengaluru,"Statistics, Tableau, SQL",7.1,2,2026-03-31
+Data Engineer,Company 6,Pune,"Docker, AWS, Spark, SQL, Python",15.5,5,2026-06-20
+ML Engineer,Company 43,Pune,"Python, Machine Learning, Deep Learning, AWS, Docker",14.4,2,2026-10-09
+Data Analyst,Company 50,Pune,"SQL, Python, Tableau, Excel",4.8,0,2026-01-01
+BI Developer,Company 40,Pune,"DAX, SQL, Power BI, Tableau",10.6,3,2026-01-27
+Data Scientist,Company 8,Bengaluru,"Pandas, SQL, Machine Learning, Deep Learning",21.0,5,2026-11-08
+Data Scientist,Company 15,Bengaluru,"SQL, Machine Learning, Python, Pandas, Deep Learning",7.8,0,2026-03-02
+Data Scientist,Company 31,Chennai,"Deep Learning, Machine Learning, Pandas, SQL",17.8,5,2026-03-16
+Data Engineer,Company 18,Pune,"ETL, Docker, Python",6.8,0,2026-09-17
+ML Engineer,Company 29,Mumbai,"Deep Learning, Git, Docker",10.8,1,2026-06-20
+BI Developer,Company 15,Pune,"DAX, ETL, Tableau, SQL, Excel",9.8,4,2026-08-31
+Data Engineer,Company 33,Mumbai,"Docker, Python, AWS, SQL",8.5,1,2026-02-21
+Data Engineer,Company 27,Delhi NCR,"ETL, AWS, SQL",10.5,1,2026-02-08
+Data Engineer,Company 55,Hyderabad,"Spark, ETL, AWS, Docker",8.0,0,2026-10-01
+Data Engineer,Company 16,Delhi NCR,"Docker, AWS, SQL, Spark",7.6,0,2026-05-28
+Data Scientist,Company 11,Delhi NCR,"Python, Statistics, Deep Learning, Machine Learning, Pandas",16.8,5,2026-01-15
+Data Analyst,Company 10,Chennai,"SQL, Python, Tableau, Excel",8.8,4,2026-10-17
+Data Scientist,Company 32,Mumbai,"SQL, Python, Statistics",8.7,1,2026-08-25
+ML Engineer,Company 5,Pune,"Deep Learning, Python, Docker, Machine Learning",12.5,1,2026-10-28
+ML Engineer,Company 55,Pune,"Docker, Deep Learning, Git, Machine Learning, Python",15.1,4,2026-07-15
+BI Developer,Company 18,Bengaluru,"Excel, Tableau, ETL, SQL",11.9,4,2026-01-26
+BI Developer,Company 41,Chennai,"DAX, Tableau, Power BI, Excel, ETL",7.5,1,2026-03-12
+Data Analyst,Company 47,Chennai,"Statistics, SQL, Python, Excel, Tableau",6.6,3,2026-06-01
+ML Engineer,Company 54,Chennai,"Docker, Machine Learning, AWS, Python, Git",12.0,2,2026-09-04
+ML Engineer,Company 56,Delhi NCR,"Deep Learning, Python, Docker, AWS, Git",11.7,1,2026-07-23
+BI Developer,Company 30,Hyderabad,"SQL, DAX, ETL, Power BI",6.1,0,2026-05-15
+BI Developer,Company 31,Bengaluru,"ETL, Tableau, SQL, Excel",7.5,1,2026-10-15
+ML Engineer,Company 8,Chennai,"Machine Learning, Python, Docker, Deep Learning, Git",14.8,4,2026-01-20
+ML Engineer,Company 25,Pune,"Python, Git, Machine Learning, Deep Learning",10.3,1,2026-10-04
+Data Engineer,Company 40,Pune,"Docker, Python, AWS, Spark, SQL",18.9,5,2026-05-24
+Data Analyst,Company 7,Delhi NCR,"Python, Excel, Power BI, Tableau, SQL",7.3,3,2026-11-27
+ML Engineer,Company 55,Pune,"Docker, Deep Learning, Machine Learning",7.4,0,2026-04-19
+BI Developer,Company 51,Mumbai,"SQL, Tableau, Power BI",6.5,1,2026-10-11
+Data Scientist,Company 55,Chennai,"SQL, Deep Learning, Machine Learning, Python, Statistics",13.9,2,2026-10-04
+ML Engineer,Company 23,Chennai,"Python, Git, Machine Learning",8.9,0,2026-01-09
+Data Scientist,Company 48,Bengaluru,"Python, SQL, Statistics, Machine Learning",7.8,0,2026-07-05
+BI Developer,Company 30,Delhi NCR,"SQL, DAX, Power BI, Tableau, ETL",10.1,2,2026-02-01
+Data Engineer,Company 5,Bengaluru,"AWS, SQL, Docker, Spark",15.4,5,2026-03-17
+Data Analyst,Company 39,Mumbai,"Python, Tableau, Statistics",8.1,4,2026-09-16
+BI Developer,Company 57,Chennai,"SQL, ETL, Power BI, DAX",12.7,5,2026-08-21
+Data Engineer,Company 43,Hyderabad,"Docker, SQL, Spark, Python",12.2,3,2026-03-20
+Data Engineer,Company 7,Delhi NCR,"SQL, Docker, ETL",15.7,4,2026-03-08
+BI Developer,Company 27,Hyderabad,"Excel, ETL, Tableau",6.5,0,2026-08-05
+Data Analyst,Company 10,Delhi NCR,"Tableau, Python, Statistics, SQL",5.4,1,2026-02-25
+ML Engineer,Company 55,Mumbai,"Deep Learning, Python, Git, Docker, AWS",20.3,4,2026-11-15
+BI Developer,Company 12,Hyderabad,"ETL, Excel, SQL, Tableau, Power BI",6.1,0,2026-06-08
+ML Engineer,Company 5,Chennai,"Python, Machine Learning, AWS, Deep Learning",18.9,4,2026-01-16
+Data Analyst,Company 11,Hyderabad,"Tableau, Excel, Power BI, Statistics, Python",7.1,3,2026-06-16
+BI Developer,Company 18,Pune,"SQL, ETL, Power BI, Excel, Tableau",6.1,0,2026-09-06
+BI Developer,Company 23,Pune,"DAX, Tableau, Power BI, Excel",5.0,0,2026-10-31
+Data Engineer,Company 1,Chennai,"Docker, Spark, SQL, AWS, Python",6.7,0,2026-04-19
+Data Scientist,Company 48,Pune,"Machine Learning, Deep Learning, Python, Statistics",16.0,5,2026-07-14
+BI Developer,Company 28,Bengaluru,"Power BI, Excel, Tableau, SQL, ETL",5.7,0,2026-02-09
+ML Engineer,Company 8,Pune,"Docker, AWS, Git, Deep Learning, Machine Learning",10.9,2,2026-06-16
+Data Scientist,Company 28,Mumbai,"Statistics, Machine Learning, Python, SQL, Deep Learning",9.6,1,2026-02-10
+Data Engineer,Company 5,Mumbai,"Docker, Spark, Python, AWS",9.4,1,2026-09-29
+BI Developer,Company 7,Chennai,"Tableau, ETL, Power BI",6.6,1,2026-03-30
+BI Developer,Company 30,Mumbai,"ETL, SQL, Power BI",14.3,5,2026-08-18
+BI Developer,Company 29,Bengaluru,"ETL, Excel, Tableau, DAX, Power BI",7.1,1,2026-11-20
+ML Engineer,Company 20,Pune,"AWS, Python, Deep Learning, Docker",8.5,0,2026-01-30
+ML Engineer,Company 29,Mumbai,"Python, Git, Docker, Machine Learning",9.1,0,2026-06-14
+BI Developer,Company 52,Hyderabad,"Excel, Power BI, SQL, ETL",6.7,0,2026-02-13
+BI Developer,Company 34,Mumbai,"Power BI, SQL, ETL, Tableau, DAX",13.6,5,2026-07-06
+ML Engineer,Company 51,Delhi NCR,"Docker, Git, Deep Learning, AWS",9.0,0,2026-02-03
+ML Engineer,Company 47,Delhi NCR,"AWS, Docker, Deep Learning",15.1,2,2026-11-05
+Data Scientist,Company 42,Delhi NCR,"Python, Pandas, SQL, Statistics",12.6,2,2026-03-08
+BI Developer,Company 43,Delhi NCR,"SQL, Tableau, DAX, Excel, Power BI",8.0,1,2026-09-27
+Data Analyst,Company 12,Chennai,"Statistics, Power BI, Python, SQL, Excel",6.2,2,2026-09-06
+Data Scientist,Company 55,Bengaluru,"SQL, Deep Learning, Python",12.0,2,2026-10-04
+BI Developer,Company 10,Chennai,"ETL, Tableau, Power BI",10.4,4,2026-11-16
+Data Scientist,Company 40,Hyderabad,"Statistics, Python, Deep Learning, SQL, Pandas",19.6,5,2026-08-18
+Data Scientist,Company 30,Hyderabad,"SQL, Machine Learning, Statistics, Python, Deep Learning",19.8,5,2026-09-15
+BI Developer,Company 42,Pune,"Power BI, ETL, Excel, DAX",6.5,0,2026-10-11
+Data Analyst,Company 29,Mumbai,"Tableau, SQL, Python, Statistics, Power BI",5.7,2,2026-08-12
+Data Analyst,Company 4,Pune,"Power BI, Python, SQL",8.7,4,2026-05-01
+Data Engineer,Company 60,Bengaluru,"Spark, Python, SQL",14.2,3,2026-11-29
+ML Engineer,Company 45,Chennai,"Machine Learning, Python, Deep Learning",21.4,5,2026-08-29
+Data Engineer,Company 36,Delhi NCR,"SQL, Docker, ETL, Python, AWS",9.4,1,2026-08-05
+Data Analyst,Company 27,Delhi NCR,"Excel, Python, SQL, Power BI",6.0,1,2026-08-23
+Data Analyst,Company 46,Chennai,"Power BI, Tableau, SQL",5.0,1,2026-01-01
+BI Developer,Company 34,Hyderabad,"Power BI, Excel, DAX, SQL",4.9,0,2026-09-27
+BI Developer,Company 41,Pune,"Excel, ETL, SQL, Power BI, Tableau",6.7,0,2026-05-10
+Data Analyst,Company 50,Mumbai,"SQL, Python, Excel, Tableau",4.7,0,2026-06-20
+Data Scientist,Company 54,Delhi NCR,"Machine Learning, Pandas, Deep Learning",9.8,1,2026-09-03
+Data Scientist,Company 13,Bengaluru,"Python, Statistics, Deep Learning",13.1,2,2026-01-22
+ML Engineer,Company 49,Delhi NCR,"AWS, Docker, Git, Machine Learning",7.7,0,2026-07-02
+Data Analyst,Company 48,Pune,"Python, Statistics, SQL, Excel, Tableau",9.9,4,2026-07-17
+ML Engineer,Company 52,Bengaluru,"Docker, Git, Deep Learning",14.0,2,2026-02-10
+Data Engineer,Company 21,Delhi NCR,"Python, ETL, Spark, Docker, SQL",6.7,0,2026-08-17
+BI Developer,Company 47,Hyderabad,"DAX, Power BI, ETL, Excel, Tableau",6.0,0,2026-08-11
+ML Engineer,Company 10,Mumbai,"Python, Git, Docker, Machine Learning, AWS",9.1,0,2026-08-13
+Data Analyst,Company 25,Mumbai,"SQL, Excel, Python",6.4,3,2026-03-20
+Data Engineer,Company 34,Hyderabad,"Spark, AWS, SQL, Docker",8.7,1,2026-11-29
+ML Engineer,Company 34,Pune,"Python, Git, Machine Learning",22.5,5,2026-03-02
+ML Engineer,Company 45,Pune,"Git, Docker, Machine Learning, Deep Learning",11.7,2,2026-03-11
+Data Analyst,Company 43,Hyderabad,"Excel, Power BI, SQL, Python",8.2,3,2026-10-09
+BI Developer,Company 8,Chennai,"Tableau, Power BI, Excel, DAX",7.9,1,2026-05-02
+Data Engineer,Company 52,Mumbai,"Spark, ETL, Docker",14.3,5,2026-02-14
+Data Analyst,Company 9,Hyderabad,"Power BI, Statistics, Tableau, Excel",4.5,0,2026-08-19
+Data Engineer,Company 28,Mumbai,"ETL, Spark, Python, Docker, SQL",10.3,1,2026-01-29
+Data Analyst,Company 23,Mumbai,"Excel, Python, Statistics, SQL, Power BI",6.1,1,2026-02-10
+ML Engineer,Company 41,Hyderabad,"Git, AWS, Deep Learning",11.2,1,2026-02-17
+BI Developer,Company 53,Bengaluru,"Power BI, Excel, ETL, SQL, DAX",4.9,0,2026-11-25
+BI Developer,Company 32,Delhi NCR,"ETL, Power BI, DAX, Tableau",5.8,0,2026-11-25
+ML Engineer,Company 45,Bengaluru,"Machine Learning, Docker, Deep Learning, Git",7.6,0,2026-08-01
+Data Engineer,Company 47,Hyderabad,"Python, Spark, Docker, AWS",14.8,3,2026-03-08
+ML Engineer,Company 18,Pune,"AWS, Python, Deep Learning, Git, Machine Learning",7.9,0,2026-02-19
+Data Analyst,Company 53,Hyderabad,"Power BI, Tableau, Statistics, SQL",6.2,1,2026-06-10
+Data Scientist,Company 57,Hyderabad,"Statistics, Pandas, Deep Learning",18.0,5,2026-02-16
+Data Engineer,Company 4,Hyderabad,"AWS, Python, ETL, Spark, Docker",7.2,0,2026-08-29
+ML Engineer,Company 49,Pune,"Python, Git, Docker, AWS, Machine Learning",14.6,3,2026-07-25
+Data Analyst,Company 25,Mumbai,"Tableau, Excel, Python, Power BI, Statistics",4.2,0,2026-10-09
+ML Engineer,Company 24,Hyderabad,"Git, AWS, Python, Docker, Deep Learning",17.8,4,2026-07-07
+Data Scientist,Company 3,Bengaluru,"Pandas, Deep Learning, Statistics",6.9,0,2026-06-20
+Data Engineer,Company 26,Mumbai,"AWS, Python, ETL, Docker, Spark",9.8,1,2026-06-03
+BI Developer,Company 31,Bengaluru,"Excel, ETL, DAX, Tableau",8.3,2,2026-02-26
+Data Engineer,Company 38,Pune,"Spark, SQL, AWS, Python, ETL",6.4,0,2026-11-19
+BI Developer,Company 13,Bengaluru,"Power BI, ETL, SQL, Tableau",5.6,0,2026-08-03
+Data Scientist,Company 56,Delhi NCR,"Deep Learning, SQL, Statistics, Machine Learning",19.4,5,2026-03-12
+BI Developer,Company 21,Chennai,"Excel, Tableau, DAX",11.5,4,2026-09-30
+ML Engineer,Company 36,Hyderabad,"Deep Learning, Git, Docker, Python, AWS",11.8,2,2026-06-02
+ML Engineer,Company 19,Bengaluru,"Machine Learning, Docker, Deep Learning, Git, AWS",13.4,2,2026-10-06
+Data Engineer,Company 46,Bengaluru,"Spark, Python, Docker, SQL",10.3,2,2026-08-15
+ML Engineer,Company 9,Bengaluru,"Docker, Machine Learning, AWS, Deep Learning, Git",13.6,2,2026-10-28
+Data Scientist,Company 4,Bengaluru,"Python, Pandas, SQL",9.6,1,2026-08-30
+Data Analyst,Company 42,Chennai,"Excel, SQL, Statistics, Power BI, Python",10.7,5,2026-05-28
+ML Engineer,Company 35,Delhi NCR,"Git, Python, AWS, Deep Learning",11.6,1,2026-01-20
+Data Scientist,Company 60,Delhi NCR,"SQL, Python, Statistics, Deep Learning",11.5,1,2026-05-29
+Data Analyst,Company 19,Pune,"Python, Tableau, SQL",8.9,3,2026-10-06
+BI Developer,Company 52,Bengaluru,"Power BI, Excel, DAX, ETL",6.8,1,2026-08-23
+ML Engineer,Company 40,Delhi NCR,"Machine Learning, Python, Deep Learning, Git, AWS",12.3,1,2026-08-07
+BI Developer,Company 31,Hyderabad,"SQL, DAX, ETL, Excel",8.3,1,2026-01-04
+ML Engineer,Company 38,Delhi NCR,"Machine Learning, Docker, Deep Learning, Git",13.4,2,2026-05-14
+ML Engineer,Company 26,Delhi NCR,"Machine Learning, Python, AWS, Git, Deep Learning",10.8,1,2026-06-09
+Data Analyst,Company 10,Pune,"Python, Statistics, Excel, SQL, Tableau",10.7,5,2026-11-07
+ML Engineer,Company 49,Chennai,"Git, AWS, Docker, Deep Learning",11.5,1,2026-11-02
+Data Analyst,Company 54,Mumbai,"Power BI, Tableau, Python, SQL, Statistics",4.9,0,2026-04-14
+BI Developer,Company 44,Chennai,"Power BI, ETL, Tableau, DAX, Excel",6.2,0,2026-09-08
+Data Analyst,Company 37,Bengaluru,"Power BI, SQL, Statistics, Tableau, Excel",10.0,5,2026-06-07
+Data Analyst,Company 3,Pune,"Python, SQL, Excel, Statistics",4.1,0,2026-02-02
+BI Developer,Company 27,Chennai,"SQL, DAX, ETL",9.5,2,2026-11-25
+Data Engineer,Company 44,Delhi NCR,"AWS, Docker, ETL, Python",8.1,0,2026-03-10
+ML Engineer,Company 47,Chennai,"Machine Learning, AWS, Docker",12.1,1,2026-01-12
+ML Engineer,Company 53,Chennai,"Git, AWS, Docker, Deep Learning",16.0,4,2026-06-27
+Data Scientist,Company 40,Bengaluru,"SQL, Python, Pandas, Machine Learning",14.6,4,2026-02-04
+Data Analyst,Company 29,Chennai,"SQL, Power BI, Statistics, Tableau, Python",8.9,4,2026-01-29
+Data Scientist,Company 20,Chennai,"Machine Learning, SQL, Deep Learning, Statistics, Pandas",11.6,1,2026-09-24
+Data Scientist,Company 41,Delhi NCR,"Machine Learning, Deep Learning, Python, Pandas",9.7,1,2026-09-11
+Data Analyst,Company 27,Chennai,"Statistics, Power BI, Python, Tableau",8.1,4,2026-04-05
+BI Developer,Company 52,Pune,"Power BI, ETL, Tableau, DAX",8.2,1,2026-10-15
+Data Engineer,Company 17,Chennai,"ETL, Docker, Python, AWS",8.5,1,2026-02-10
+Data Engineer,Company 25,Delhi NCR,"SQL, ETL, Python, Docker",11.3,2,2026-01-21
+Data Analyst,Company 14,Hyderabad,"Tableau, Statistics, Excel",9.2,5,2026-01-08
+Data Scientist,Company 45,Mumbai,"Deep Learning, Python, Statistics",10.6,1,2026-07-23
+Data Scientist,Company 17,Hyderabad,"Machine Learning, Deep Learning, Statistics, SQL, Pandas",12.0,2,2026-09-12
+Data Engineer,Company 24,Hyderabad,"Docker, AWS, Spark",8.8,1,2026-10-16
+Data Scientist,Company 10,Chennai,"SQL, Python, Machine Learning, Statistics, Deep Learning",11.3,2,2026-07-14
+BI Developer,Company 49,Pune,"DAX, Excel, Tableau",10.1,2,2026-11-25
+Data Engineer,Company 12,Mumbai,"Python, Spark, Docker, SQL",19.1,5,2026-01-31
+BI Developer,Company 9,Delhi NCR,"SQL, ETL, Excel",10.6,4,2026-03-19
+Data Analyst,Company 40,Delhi NCR,"Tableau, Power BI, Python",4.6,0,2026-11-12
+Data Engineer,Company 2,Mumbai,"AWS, SQL, ETL, Spark, Python",7.7,0,2026-10-02
+ML Engineer,Company 59,Bengaluru,"AWS, Docker, Machine Learning",8.7,0,2026-05-04
+Data Scientist,Company 24,Pune,"Pandas, Machine Learning, Deep Learning, SQL, Statistics",7.8,0,2026-05-05
+Data Scientist,Company 25,Pune,"Deep Learning, Python, Pandas, Statistics",16.3,4,2026-01-29
+Data Analyst,Company 58,Mumbai,"Excel, SQL, Power BI, Statistics, Python",4.9,0,2026-04-28
+Data Scientist,Company 58,Mumbai,"Pandas, Statistics, Machine Learning, Python, Deep Learning",12.2,2,2026-01-17
+Data Scientist,Company 60,Bengaluru,"Python, SQL, Pandas, Machine Learning",14.9,4,2026-10-16
+Data Scientist,Company 33,Delhi NCR,"Statistics, Pandas, Machine Learning, SQL, Python",9.2,0,2026-01-28
+Data Analyst,Company 50,Hyderabad,"Excel, SQL, Python, Power BI",7.3,4,2026-05-20
+Data Engineer,Company 44,Mumbai,"Python, Spark, AWS, Docker",9.5,1,2026-02-13
+BI Developer,Company 25,Delhi NCR,"Power BI, SQL, Excel, ETL",7.9,1,2026-03-20
+Data Engineer,Company 29,Hyderabad,"Spark, SQL, ETL, AWS",11.8,2,2026-02-22
+Data Scientist,Company 7,Bengaluru,"SQL, Statistics, Pandas",13.8,4,2026-10-11
+Data Analyst,Company 25,Bengaluru,"Tableau, Python, Power BI, SQL, Excel",9.4,4,2026-10-14
+Data Scientist,Company 20,Hyderabad,"Pandas, SQL, Statistics, Python, Machine Learning",11.9,2,2026-02-02
+Data Scientist,Company 24,Hyderabad,"Machine Learning, Statistics, Deep Learning, SQL",9.1,0,2026-11-17
+Data Engineer,Company 1,Pune,"ETL, Python, AWS, SQL, Spark",10.2,2,2026-11-14
+Data Engineer,Company 20,Hyderabad,"AWS, Spark, Docker, ETL",9.3,1,2026-04-13
+Data Engineer,Company 37,Chennai,"Python, AWS, Spark, Docker",15.4,5,2026-05-24
+Data Engineer,Company 44,Mumbai,"SQL, ETL, Python, Spark",7.6,1,2026-08-25
+Data Scientist,Company 9,Delhi NCR,"Machine Learning, Python, Statistics, Deep Learning",16.8,5,2026-05-10
+Data Scientist,Company 35,Mumbai,"Statistics, Deep Learning, Python, SQL, Machine Learning",18.3,4,2026-08-03
+BI Developer,Company 50,Chennai,"Tableau, Excel, SQL",6.0,0,2026-07-01
+Data Scientist,Company 1,Bengaluru,"Pandas, Python, Statistics, SQL, Machine Learning",7.2,0,2026-09-19
+BI Developer,Company 30,Delhi NCR,"Excel, ETL, Power BI, DAX, Tableau",12.0,4,2026-09-14
+Data Scientist,Company 59,Bengaluru,"Python, Statistics, Deep Learning, SQL",13.9,4,2026-03-14
+ML Engineer,Company 23,Pune,"Deep Learning, Docker, Machine Learning, Git",17.0,5,2026-08-20
+ML Engineer,Company 55,Hyderabad,"Deep Learning, Python, AWS",9.0,0,2026-03-26
+Data Scientist,Company 15,Pune,"SQL, Pandas, Deep Learning, Statistics, Machine Learning",18.8,5,2026-04-06
+Data Engineer,Company 25,Bengaluru,"SQL, ETL, Python, AWS",15.6,4,2026-04-16
+ML Engineer,Company 21,Chennai,"Python, AWS, Git, Deep Learning, Docker",15.0,3,2026-05-15
+Data Engineer,Company 23,Hyderabad,"Docker, Spark, AWS, ETL, Python",8.0,0,2026-11-13
+Data Scientist,Company 8,Chennai,"Deep Learning, Machine Learning, Python, Pandas, Statistics",13.1,3,2026-04-04
+ML Engineer,Company 28,Chennai,"Machine Learning, AWS, Docker, Git, Python",17.4,4,2026-10-03
+Data Scientist,Company 54,Pune,"SQL, Statistics, Machine Learning, Python, Pandas",14.6,3,2026-07-03
+Data Analyst,Company 27,Delhi NCR,"Excel, Statistics, Power BI, Python",9.8,5,2026-08-16
+Data Engineer,Company 19,Bengaluru,"SQL, ETL, Docker",8.3,1,2026-10-03
+ML Engineer,Company 37,Bengaluru,"Docker, AWS, Git",7.9,0,2026-10-06
+ML Engineer,Company 20,Bengaluru,"Python, Docker, Machine Learning, AWS, Git",10.6,1,2026-06-28
+Data Analyst,Company 56,Delhi NCR,"SQL, Excel, Tableau, Python",7.9,3,2026-08-08
+Data Scientist,Company 39,Mumbai,"SQL, Deep Learning, Pandas, Python, Statistics",10.6,2,2026-05-30
+ML Engineer,Company 18,Delhi NCR,"Deep Learning, AWS, Python, Docker, Machine Learning",7.5,0,2026-03-09
+Data Scientist,Company 32,Chennai,"Deep Learning, Machine Learning, SQL",16.4,4,2026-05-18
+Data Engineer,Company 45,Hyderabad,"AWS, SQL, ETL, Python",10.7,2,2026-09-07
+ML Engineer,Company 51,Mumbai,"Python, Git, Docker, Deep Learning, Machine Learning",8.3,0,2026-08-08
+Data Scientist,Company 37,Pune,"Machine Learning, Deep Learning, Pandas, SQL",10.9,1,2026-01-25
+Data Analyst,Company 60,Chennai,"Statistics, Power BI, SQL",4.2,0,2026-01-01
+Data Engineer,Company 56,Hyderabad,"Docker, Python, Spark",7.8,1,2026-07-04
+ML Engineer,Company 41,Hyderabad,"Deep Learning, Machine Learning, Python",18.8,4,2026-04-30
+Data Engineer,Company 9,Mumbai,"SQL, Docker, ETL, AWS, Python",6.5,0,2026-08-16
+Data Analyst,Company 45,Chennai,"Statistics, Python, SQL",8.7,4,2026-04-28
+Data Engineer,Company 24,Hyderabad,"Docker, SQL, ETL",11.1,3,2026-03-10
+Data Scientist,Company 29,Hyderabad,"Pandas, Deep Learning, Python",10.7,1,2026-11-18
+Data Scientist,Company 9,Bengaluru,"Pandas, Statistics, SQL, Python",8.1,0,2026-07-16
+ML Engineer,Company 16,Mumbai,"Deep Learning, Machine Learning, AWS, Docker",8.9,0,2026-11-08
+ML Engineer,Company 19,Delhi NCR,"Python, Deep Learning, Machine Learning, AWS, Git",14.8,4,2026-05-03
+Data Engineer,Company 34,Bengaluru,"SQL, Python, AWS, Spark",8.4,0,2026-06-12
+Data Scientist,Company 49,Pune,"Pandas, Statistics, Machine Learning, Deep Learning",11.5,1,2026-02-07
+Data Analyst,Company 51,Pune,"SQL, Statistics, Python, Tableau, Power BI",4.3,0,2026-11-18
+BI Developer,Company 18,Bengaluru,"DAX, ETL, SQL, Tableau",6.7,1,2026-09-19
+Data Scientist,Company 20,Delhi NCR,"Pandas, Machine Learning, Statistics",7.7,0,2026-05-03
+Data Analyst,Company 40,Mumbai,"SQL, Power BI, Statistics",8.3,5,2026-03-31
+Data Analyst,Company 32,Hyderabad,"Statistics, Excel, SQL",5.5,1,2026-05-13
+Data Scientist,Company 52,Pune,"SQL, Machine Learning, Python, Statistics",12.9,3,2026-02-02
+ML Engineer,Company 32,Mumbai,"AWS, Python, Docker, Machine Learning, Deep Learning",7.6,0,2026-03-22
+ML Engineer,Company 3,Bengaluru,"AWS, Python, Machine Learning",7.9,0,2026-08-30
+ML Engineer,Company 15,Hyderabad,"Machine Learning, Git, Python, Deep Learning",16.0,4,2026-06-13
+ML Engineer,Company 12,Chennai,"AWS, Deep Learning, Python",9.5,0,2026-01-24
+Data Engineer,Company 6,Mumbai,"AWS, Spark, ETL",12.5,3,2026-07-08
+Data Scientist,Company 38,Pune,"Pandas, Machine Learning, SQL, Statistics",16.4,3,2026-04-11
+BI Developer,Company 15,Mumbai,"Power BI, SQL, DAX",5.4,0,2026-01-05
+ML Engineer,Company 14,Mumbai,"Git, Docker, Deep Learning",10.0,0,2026-08-03
+Data Engineer,Company 59,Chennai,"Python, Spark, SQL",8.1,0,2026-09-24
+Data Engineer,Company 41,Pune,"Spark, AWS, SQL, Docker, ETL",7.7,1,2026-10-18
+Data Analyst,Company 55,Hyderabad,"Statistics, Excel, Tableau, Power BI",7.5,2,2026-07-21
+ML Engineer,Company 9,Mumbai,"Docker, Deep Learning, Machine Learning, Python",9.4,1,2026-02-24
+Data Scientist,Company 50,Chennai,"Statistics, Machine Learning, Deep Learning, Python",13.8,3,2026-08-26
+ML Engineer,Company 14,Hyderabad,"Python, Machine Learning, Deep Learning",7.6,0,2026-05-08
+ML Engineer,Company 2,Pune,"AWS, Python, Deep Learning, Machine Learning",12.1,1,2026-10-12
+BI Developer,Company 8,Bengaluru,"SQL, DAX, ETL",6.1,1,2026-04-24
+Data Scientist,Company 59,Bengaluru,"Statistics, Machine Learning, Python",10.0,2,2026-02-03
+Data Scientist,Company 30,Bengaluru,"Statistics, SQL, Python, Pandas, Deep Learning",7.0,0,2026-10-21
+Data Engineer,Company 23,Chennai,"AWS, Docker, SQL, Python, Spark",10.3,1,2026-05-21
+ML Engineer,Company 32,Pune,"Machine Learning, Python, Git, Deep Learning",14.7,2,2026-09-03
+Data Analyst,Company 13,Delhi NCR,"Python, Power BI, Excel",9.9,4,2026-09-27
+Data Scientist,Company 35,Pune,"Pandas, Python, Statistics, Machine Learning, SQL",17.1,5,2026-10-17
+BI Developer,Company 39,Chennai,"DAX, Tableau, Power BI, SQL",8.5,3,2026-05-24
+Data Analyst,Company 16,Delhi NCR,"Tableau, Python, Excel, SQL",3.9,0,2026-10-01
+Data Analyst,Company 12,Chennai,"Tableau, Power BI, Python",5.6,1,2026-07-03
+BI Developer,Company 54,Pune,"ETL, Tableau, Power BI",7.3,1,2026-03-31
+Data Engineer,Company 2,Mumbai,"SQL, Docker, Python",9.0,1,2026-06-19
+BI Developer,Company 4,Bengaluru,"Power BI, Tableau, ETL",8.9,3,2026-03-14
+Data Analyst,Company 22,Hyderabad,"Python, SQL, Statistics, Power BI, Excel",4.0,0,2026-03-22
+Data Engineer,Company 43,Mumbai,"AWS, Spark, Python, ETL, Docker",10.0,1,2026-07-13
+ML Engineer,Company 55,Mumbai,"Git, Deep Learning, Machine Learning, Python, AWS",14.7,4,2026-11-05
+ML Engineer,Company 48,Bengaluru,"Machine Learning, AWS, Python, Git, Docker",13.9,3,2026-06-13
+Data Scientist,Company 16,Delhi NCR,"Python, Machine Learning, Statistics, Deep Learning, SQL",8.5,1,2026-05-12
+Data Analyst,Company 57,Pune,"SQL, Statistics, Power BI, Excel, Python",5.4,1,2026-07-13
+ML Engineer,Company 29,Bengaluru,"Docker, Python, Git, Deep Learning, AWS",11.9,1,2026-01-18
+ML Engineer,Company 22,Chennai,"Deep Learning, Git, Python",9.8,0,2026-03-24
+Data Analyst,Company 42,Chennai,"SQL, Python, Power BI, Tableau, Statistics",9.1,4,2026-08-11
+Data Scientist,Company 27,Delhi NCR,"Python, Machine Learning, SQL",10.1,1,2026-10-04
+ML Engineer,Company 37,Mumbai,"Deep Learning, Git, Machine Learning, Python, AWS",19.5,4,2026-03-20
+Data Analyst,Company 13,Bengaluru,"SQL, Power BI, Statistics, Excel",8.2,5,2026-03-29
+ML Engineer,Company 31,Pune,"Docker, Python, Deep Learning",19.8,4,2026-05-16
+Data Analyst,Company 12,Pune,"Tableau, Power BI, Excel, Statistics, Python",6.4,3,2026-08-14
+Data Engineer,Company 6,Delhi NCR,"Python, Spark, SQL, AWS",6.8,0,2026-10-05
+Data Engineer,Company 37,Chennai,"Python, ETL, SQL, Docker, Spark",16.3,5,2026-02-10
+Data Engineer,Company 11,Chennai,"SQL, ETL, Python, Docker, AWS",10.0,1,2026-03-06
+Data Analyst,Company 54,Mumbai,"SQL, Power BI, Excel, Python",5.0,1,2026-02-04
+Data Analyst,Company 59,Bengaluru,"Tableau, Power BI, Python, Excel",10.8,5,2026-11-16
+BI Developer,Company 60,Bengaluru,"DAX, SQL, ETL, Excel, Tableau",5.9,0,2026-02-21
+ML Engineer,Company 3,Chennai,"Deep Learning, Docker, Git, Machine Learning, AWS",18.2,5,2026-03-15
+BI Developer,Company 4,Delhi NCR,"ETL, DAX, SQL, Power BI, Tableau",7.2,1,2026-05-18
+ML Engineer,Company 54,Pune,"Deep Learning, Git, AWS",14.6,2,2026-02-20
+Data Scientist,Company 47,Pune,"Machine Learning, Statistics, Deep Learning",12.4,2,2026-02-15
+Data Scientist,Company 53,Bengaluru,"SQL, Statistics, Pandas, Machine Learning",14.1,3,2026-03-23
+Data Analyst,Company 12,Chennai,"Statistics, Tableau, Power BI, SQL",4.9,0,2026-04-13
+Data Analyst,Company 46,Chennai,"SQL, Power BI, Statistics",7.0,3,2026-08-26
+BI Developer,Company 32,Mumbai,"ETL, SQL, Excel, DAX",10.0,3,2026-08-31
+BI Developer,Company 2,Pune,"Tableau, ETL, Power BI, DAX, SQL",7.4,2,2026-10-20
+Data Scientist,Company 42,Pune,"Deep Learning, SQL, Pandas",12.0,2,2026-01-05
+Data Engineer,Company 17,Mumbai,"Docker, Python, SQL",10.0,1,2026-06-06
+ML Engineer,Company 30,Hyderabad,"Docker, Deep Learning, Git, Machine Learning",11.5,1,2026-11-16
+Data Engineer,Company 44,Bengaluru,"SQL, Docker, Spark, AWS, Python",10.8,2,2026-06-22
+ML Engineer,Company 10,Mumbai,"Deep Learning, Git, AWS, Docker, Machine Learning",11.8,1,2026-01-30
+BI Developer,Company 42,Pune,"ETL, Tableau, Power BI, Excel",6.7,0,2026-05-13
+Data Engineer,Company 44,Mumbai,"AWS, SQL, Python, Docker",9.4,1,2026-09-01
+ML Engineer,Company 9,Delhi NCR,"Deep Learning, Machine Learning, AWS, Docker, Python",18.1,5,2026-10-14
+Data Scientist,Company 27,Hyderabad,"Machine Learning, Python, SQL, Statistics, Pandas",11.4,2,2026-10-27
+ML Engineer,Company 31,Chennai,"Python, Docker, Git, Deep Learning",8.6,0,2026-07-15
+BI Developer,Company 22,Pune,"DAX, SQL, Power BI, Excel",8.4,1,2026-08-23
+Data Scientist,Company 41,Chennai,"Deep Learning, SQL, Python, Pandas",13.1,3,2026-01-30
+Data Analyst,Company 32,Bengaluru,"Python, Excel, Tableau, Statistics",4.7,1,2026-08-11
+Data Engineer,Company 35,Chennai,"AWS, Docker, ETL, SQL",7.7,0,2026-01-08
+ML Engineer,Company 45,Hyderabad,"Machine Learning, Python, AWS, Deep Learning, Docker",10.1,1,2026-02-22
+Data Engineer,Company 19,Pune,"ETL, Spark, Python, SQL, Docker",11.7,2,2026-11-02
+BI Developer,Company 49,Chennai,"DAX, Power BI, Tableau, Excel",9.0,3,2026-07-26
+Data Analyst,Company 38,Mumbai,"Excel, Statistics, Tableau",3.8,0,2026-07-07
+Data Analyst,Company 43,Bengaluru,"Statistics, Python, SQL, Tableau",4.5,0,2026-01-11
+Data Analyst,Company 31,Delhi NCR,"SQL, Power BI, Tableau, Excel, Statistics",5.7,2,2026-11-19
+Data Analyst,Company 27,Bengaluru,"Power BI, SQL, Python, Statistics",5.4,1,2026-11-13
+Data Analyst,Company 50,Hyderabad,"SQL, Statistics, Power BI, Tableau",6.0,1,2026-04-14
+ML Engineer,Company 45,Pune,"Docker, Deep Learning, Machine Learning, Python, Git",10.2,1,2026-01-02
+Data Analyst,Company 47,Delhi NCR,"SQL, Statistics, Power BI, Tableau, Python",3.7,0,2026-05-12
+Data Scientist,Company 53,Chennai,"Machine Learning, Deep Learning, Statistics, Python",8.9,0,2026-05-29
+ML Engineer,Company 55,Chennai,"Deep Learning, Docker, Python, AWS, Git",9.1,0,2026-03-29
+ML Engineer,Company 24,Hyderabad,"Docker, AWS, Deep Learning, Git",7.7,0,2026-07-25
+Data Engineer,Company 8,Chennai,"Spark, AWS, ETL, Python",9.6,1,2026-01-31
+Data Scientist,Company 12,Mumbai,"Statistics, Pandas, Deep Learning",17.3,5,2026-07-03
+BI Developer,Company 8,Pune,"ETL, Power BI, DAX",12.9,5,2026-02-02
+ML Engineer,Company 28,Delhi NCR,"Deep Learning, Python, Machine Learning, Git, Docker",9.3,0,2026-09-04
+ML Engineer,Company 42,Chennai,"Git, Docker, Machine Learning, Deep Learning, Python",8.6,0,2026-08-29
+Data Engineer,Company 22,Hyderabad,"SQL, AWS, Spark",7.6,1,2026-04-25
+BI Developer,Company 52,Mumbai,"DAX, ETL, Power BI, SQL, Excel",12.9,5,2026-09-13
+Data Engineer,Company 27,Bengaluru,"SQL, AWS, Docker, ETL",14.8,4,2026-01-01
+Data Analyst,Company 24,Bengaluru,"Tableau, Python, Excel, Statistics, Power BI",8.5,3,2026-08-21
+ML Engineer,Company 8,Bengaluru,"AWS, Git, Docker, Deep Learning, Machine Learning",21.4,5,2026-04-24
+Data Analyst,Company 3,Chennai,"Python, Statistics, Tableau, Power BI",4.3,0,2026-07-29
+Data Analyst,Company 14,Pune,"Tableau, Excel, Statistics, SQL",9.7,4,2026-04-08
+ML Engineer,Company 30,Delhi NCR,"Docker, Python, AWS",20.3,5,2026-09-16
+Data Scientist,Company 54,Mumbai,"Python, Pandas, Deep Learning, Machine Learning",15.9,4,2026-09-18
+Data Scientist,Company 33,Pune,"Pandas, SQL, Deep Learning, Python, Statistics",13.6,3,2026-11-08
+Data Scientist,Company 9,Pune,"Statistics, Machine Learning, Pandas, SQL",10.3,1,2026-09-20
+ML Engineer,Company 44,Hyderabad,"AWS, Deep Learning, Machine Learning, Python, Git",14.9,2,2026-03-09
+Data Scientist,Company 44,Delhi NCR,"Pandas, Machine Learning, Python, SQL, Deep Learning",18.2,4,2026-10-01
+ML Engineer,Company 10,Bengaluru,"Python, AWS, Git, Docker",18.5,4,2026-04-13
+ML Engineer,Company 45,Hyderabad,"Deep Learning, Git, Machine Learning",7.7,0,2026-10-05
+Data Analyst,Company 16,Mumbai,"Power BI, SQL, Excel, Python",9.6,4,2026-05-28
+Data Analyst,Company 1,Delhi NCR,"Power BI, Statistics, Python, Tableau",3.9,0,2026-11-14
+Data Engineer,Company 19,Pune,"Docker, Spark, Python",8.0,1,2026-02-08
+Data Scientist,Company 3,Pune,"Deep Learning, Pandas, Python",14.8,4,2026-05-16
+Data Scientist,Company 30,Delhi NCR,"Pandas, Machine Learning, Python",16.1,3,2026-01-21
+Data Scientist,Company 5,Delhi NCR,"Pandas, Python, Machine Learning, SQL",13.1,3,2026-04-23
+Data Scientist,Company 23,Chennai,"Python, Pandas, SQL, Statistics, Machine Learning",8.9,0,2026-06-19
+ML Engineer,Company 8,Delhi NCR,"Deep Learning, Machine Learning, Docker, Git",8.2,0,2026-05-04
+BI Developer,Company 17,Mumbai,"Power BI, SQL, Tableau, ETL, Excel",12.5,4,2026-01-13
+BI Developer,Company 19,Delhi NCR,"Excel, ETL, DAX, Power BI",5.1,0,2026-09-21
+Data Analyst,Company 14,Delhi NCR,"Excel, Tableau, SQL",4.5,0,2026-04-20
+Data Engineer,Company 48,Delhi NCR,"Python, ETL, AWS",6.3,0,2026-08-24
+ML Engineer,Company 51,Hyderabad,"Python, Git, AWS",11.0,1,2026-10-22
+Data Scientist,Company 28,Hyderabad,"Statistics, Deep Learning, Pandas, Machine Learning",13.4,4,2026-03-02
+BI Developer,Company 45,Bengaluru,"ETL, Excel, SQL",5.5,0,2026-09-15
+Data Analyst,Company 25,Pune,"Statistics, Python, SQL, Excel",10.9,5,2026-01-16
+Data Engineer,Company 51,Mumbai,"ETL, Python, Docker",13.5,4,2026-11-21
+Data Scientist,Company 8,Bengaluru,"Deep Learning, Machine Learning, Python, Pandas",8.2,1,2026-11-02
+Data Engineer,Company 27,Delhi NCR,"ETL, SQL, Spark, Docker, Python",10.1,1,2026-03-14
+Data Scientist,Company 8,Chennai,"SQL, Pandas, Machine Learning",10.5,1,2026-10-18
+Data Analyst,Company 7,Chennai,"Power BI, Tableau, SQL, Excel, Statistics",7.0,2,2026-09-07
+ML Engineer,Company 58,Chennai,"Machine Learning, Git, Python, AWS",8.1,0,2026-08-19
+ML Engineer,Company 28,Chennai,"Git, Deep Learning, Machine Learning, AWS, Docker",12.7,3,2026-05-07
+Data Scientist,Company 57,Pune,"Deep Learning, Statistics, Machine Learning, SQL, Python",13.8,3,2026-07-03
+ML Engineer,Company 54,Hyderabad,"AWS, Python, Machine Learning, Deep Learning",9.7,0,2026-03-13
+BI Developer,Company 55,Mumbai,"Tableau, SQL, Excel",6.0,0,2026-10-25
+BI Developer,Company 35,Mumbai,"Excel, Power BI, SQL, Tableau",8.6,2,2026-03-18
+ML Engineer,Company 33,Mumbai,"Machine Learning, AWS, Deep Learning, Python",16.9,5,2026-07-06
+BI Developer,Company 29,Chennai,"ETL, Power BI, Excel",6.4,1,2026-10-17
+Data Scientist,Company 15,Bengaluru,"Deep Learning, Statistics, Machine Learning, Python, Pandas",16.6,5,2026-04-30
+Data Analyst,Company 57,Bengaluru,"Excel, Tableau, Python, Statistics, Power BI",8.3,5,2026-11-29
+ML Engineer,Company 38,Mumbai,"Git, AWS, Deep Learning",13.4,2,2026-07-12
+Data Engineer,Company 34,Pune,"ETL, SQL, Spark, Python",8.6,1,2026-06-26
+Data Engineer,Company 15,Bengaluru,"ETL, SQL, Python, AWS",9.1,1,2026-05-24
+Data Scientist,Company 43,Chennai,"SQL, Deep Learning, Machine Learning",7.7,0,2026-06-19
+Data Analyst,Company 42,Pune,"Statistics, Power BI, Tableau, SQL",4.5,1,2026-01-23
+Data Scientist,Company 4,Chennai,"Pandas, SQL, Deep Learning, Machine Learning, Python",9.1,1,2026-04-03
+BI Developer,Company 6,Chennai,"Excel, ETL, SQL, Tableau",8.5,2,2026-08-30
+Data Engineer,Company 40,Delhi NCR,"Python, AWS, Docker",9.1,1,2026-03-27
+ML Engineer,Company 25,Chennai,"AWS, Git, Python, Docker",15.1,4,2026-04-14
+BI Developer,Company 31,Mumbai,"ETL, DAX, Power BI, Tableau, SQL",7.5,1,2026-09-30
+BI Developer,Company 58,Delhi NCR,"SQL, DAX, Power BI",6.0,0,2026-09-25
+Data Engineer,Company 51,Pune,"SQL, ETL, AWS, Docker",15.6,5,2026-10-22
+Data Analyst,Company 19,Mumbai,"Excel, Python, Power BI, SQL",4.9,0,2026-07-29
+ML Engineer,Company 25,Delhi NCR,"Python, Git, AWS",7.7,0,2026-06-11
+Data Engineer,Company 17,Mumbai,"SQL, Python, AWS, Spark",10.6,2,2026-07-07
+BI Developer,Company 12,Hyderabad,"ETL, DAX, Power BI, Excel",13.4,5,2026-09-05
+ML Engineer,Company 55,Delhi NCR,"AWS, Deep Learning, Docker, Git",9.4,1,2026-04-28
+Data Engineer,Company 52,Mumbai,"Python, SQL, Docker, Spark, AWS",13.2,3,2026-01-27
+Data Scientist,Company 60,Mumbai,"Deep Learning, Python, Pandas, Statistics",17.6,5,2026-02-02
+ML Engineer,Company 60,Pune,"Deep Learning, Python, AWS",18.1,4,2026-09-24
+ML Engineer,Company 1,Chennai,"AWS, Python, Machine Learning, Deep Learning, Docker",22.0,5,2026-09-23
+ML Engineer,Company 44,Bengaluru,"Python, AWS, Machine Learning",10.3,1,2026-01-01
+Data Scientist,Company 26,Mumbai,"Machine Learning, Statistics, Deep Learning",14.4,4,2026-01-08
+Data Analyst,Company 53,Hyderabad,"Tableau, Python, Statistics",6.9,3,2026-04-10
+Data Engineer,Company 33,Bengaluru,"ETL, SQL, Spark, Docker",14.8,4,2026-09-15
+ML Engineer,Company 45,Pune,"Python, AWS, Deep Learning, Docker",15.1,2,2026-10-16
+Data Engineer,Company 31,Bengaluru,"Spark, AWS, ETL",6.6,0,2026-07-15
+Data Scientist,Company 45,Hyderabad,"Deep Learning, SQL, Machine Learning, Pandas, Statistics",7.2,0,2026-02-17
+Data Engineer,Company 21,Hyderabad,"Docker, Spark, SQL, ETL, AWS",14.8,5,2026-10-21
+ML Engineer,Company 16,Delhi NCR,"Git, Machine Learning, Docker",9.9,1,2026-05-16
+Data Scientist,Company 50,Bengaluru,"SQL, Deep Learning, Machine Learning",8.6,1,2026-02-10
+Data Engineer,Company 32,Mumbai,"SQL, ETL, Docker, Python, Spark",14.3,3,2026-09-09
+Data Scientist,Company 34,Pune,"Machine Learning, Statistics, SQL, Deep Learning, Python",7.8,0,2026-10-04
+Data Analyst,Company 21,Delhi NCR,"Python, Power BI, Excel, Tableau, SQL",8.2,5,2026-04-18
+Data Engineer,Company 36,Hyderabad,"SQL, Spark, ETL, AWS, Python",8.2,1,2026-08-30
+BI Developer,Company 27,Delhi NCR,"Tableau, Power BI, DAX, Excel",7.8,1,2026-07-06
+Data Engineer,Company 53,Bengaluru,"AWS, Python, ETL, Spark",9.7,1,2026-05-01
+BI Developer,Company 31,Bengaluru,"DAX, Power BI, Excel, Tableau",6.4,1,2026-09-13
+Data Scientist,Company 36,Mumbai,"Pandas, Deep Learning, Machine Learning, SQL, Statistics",10.1,2,2026-02-20
+Data Scientist,Company 29,Delhi NCR,"SQL, Machine Learning, Statistics",7.4,0,2026-07-04
+ML Engineer,Company 23,Delhi NCR,"AWS, Deep Learning, Git, Python, Machine Learning",10.0,0,2026-04-12
+BI Developer,Company 44,Mumbai,"ETL, Excel, Power BI, DAX, Tableau",10.1,3,2026-08-17
+Data Analyst,Company 56,Chennai,"Tableau, Python, Power BI, Statistics",5.7,1,2026-06-22
+Data Engineer,Company 22,Chennai,"ETL, Docker, AWS, SQL, Spark",8.4,1,2026-05-30
+ML Engineer,Company 27,Chennai,"Git, Docker, Deep Learning, Machine Learning, AWS",17.6,5,2026-01-12
+Data Scientist,Company 7,Bengaluru,"SQL, Machine Learning, Python, Statistics, Pandas",13.6,4,2026-08-31
+BI Developer,Company 17,Mumbai,"SQL, DAX, ETL",5.1,0,2026-07-19
+ML Engineer,Company 9,Mumbai,"Machine Learning, Deep Learning, Docker",12.1,1,2026-01-15
+Data Analyst,Company 9,Delhi NCR,"Python, Statistics, Power BI, Excel, Tableau",10.0,5,2026-10-30
+BI Developer,Company 59,Hyderabad,"ETL, Excel, DAX, Tableau",8.6,2,2026-04-27
+Data Analyst,Company 20,Bengaluru,"Python, Statistics, Power BI, Excel",4.5,1,2026-03-11
+ML Engineer,Company 49,Pune,"Docker, AWS, Python, Deep Learning",18.3,5,2026-08-09
+ML Engineer,Company 26,Chennai,"Machine Learning, Python, Deep Learning, AWS, Git",15.5,4,2026-11-27
+Data Engineer,Company 34,Mumbai,"Python, Spark, SQL, Docker",10.0,1,2026-05-20
+ML Engineer,Company 12,Chennai,"Git, AWS, Deep Learning, Machine Learning, Python",8.0,0,2026-11-23
+Data Engineer,Company 10,Bengaluru,"AWS, Spark, Docker, SQL, Python",8.3,0,2026-01-12
+Data Scientist,Company 47,Bengaluru,"Machine Learning, Deep Learning, SQL",16.4,5,2026-03-19
+Data Analyst,Company 24,Pune,"Excel, Python, Power BI, Statistics",10.5,5,2026-01-17
+ML Engineer,Company 5,Mumbai,"Machine Learning, Python, Deep Learning",17.3,4,2026-04-09
+ML Engineer,Company 16,Delhi NCR,"Python, Git, Machine Learning, Docker",23.0,5,2026-04-12
+Data Engineer,Company 60,Hyderabad,"SQL, ETL, Python, AWS, Spark",9.6,2,2026-01-22
+BI Developer,Company 24,Bengaluru,"SQL, Tableau, DAX, Excel, Power BI",8.1,1,2026-04-22
+Data Analyst,Company 11,Hyderabad,"Statistics, Power BI, Python",4.4,0,2026-07-22
+Data Scientist,Company 24,Bengaluru,"Python, Pandas, Statistics",9.1,1,2026-09-13
+Data Analyst,Company 45,Mumbai,"Tableau, Python, SQL, Power BI, Excel",6.0,1,2026-03-06
+Data Engineer,Company 47,Chennai,"Spark, ETL, Docker",13.7,5,2026-07-13
+ML Engineer,Company 35,Delhi NCR,"Machine Learning, Deep Learning, Python, Git, AWS",13.0,2,2026-10-18
+Data Scientist,Company 34,Chennai,"Machine Learning, Deep Learning, Statistics, SQL, Python",7.8,0,2026-05-15
+BI Developer,Company 57,Bengaluru,"DAX, SQL, ETL, Tableau",7.5,1,2026-07-06
+BI Developer,Company 34,Delhi NCR,"Tableau, SQL, DAX",7.2,1,2026-10-10
+Data Scientist,Company 7,Mumbai,"Machine Learning, Deep Learning, Statistics, Pandas, SQL",8.3,0,2026-01-23
+Data Scientist,Company 13,Bengaluru,"Python, SQL, Deep Learning",15.2,5,2026-11-25
+Data Engineer,Company 39,Delhi NCR,"AWS, ETL, Spark, SQL, Python",7.7,1,2026-04-17
+Data Engineer,Company 53,Hyderabad,"AWS, SQL, Spark",16.0,4,2026-01-30
+BI Developer,Company 14,Mumbai,"Excel, SQL, ETL, Power BI",5.0,0,2026-04-29
+BI Developer,Company 36,Delhi NCR,"Power BI, ETL, Excel, Tableau",7.4,1,2026-02-24
+BI Developer,Company 51,Chennai,"ETL, DAX, Excel, SQL",7.3,1,2026-09-16
+ML Engineer,Company 55,Hyderabad,"Machine Learning, AWS, Docker, Git, Deep Learning",14.8,3,2026-11-21
+Data Engineer,Company 50,Mumbai,"Spark, ETL, Python, Docker, SQL",16.7,4,2026-05-11
+ML Engineer,Company 19,Mumbai,"Docker, Git, Python, Deep Learning",7.2,0,2026-03-11
+ML Engineer,Company 2,Delhi NCR,"Deep Learning, Machine Learning, AWS",16.9,3,2026-10-11
+BI Developer,Company 23,Chennai,"Excel, ETL, Power BI, SQL, Tableau",11.5,5,2026-07-07
+BI Developer,Company 37,Pune,"Power BI, Tableau, Excel",5.9,0,2026-04-22
+Data Analyst,Company 3,Delhi NCR,"Python, Power BI, Excel, Tableau, SQL",7.2,2,2026-07-15
+Data Analyst,Company 60,Bengaluru,"Python, Statistics, Power BI",9.8,4,2026-04-27
+BI Developer,Company 34,Bengaluru,"ETL, DAX, SQL",8.2,2,2026-10-17
+Data Scientist,Company 29,Mumbai,"Pandas, SQL, Deep Learning, Python",16.4,4,2026-02-16
+Data Scientist,Company 6,Pune,"Machine Learning, Statistics, SQL, Python",14.3,3,2026-01-26
+BI Developer,Company 50,Delhi NCR,"Tableau, SQL, DAX, ETL",10.2,4,2026-03-11
+Data Engineer,Company 16,Bengaluru,"Python, AWS, ETL, Spark, SQL",8.3,1,2026-08-09
+ML Engineer,Company 24,Hyderabad,"AWS, Python, Git, Deep Learning, Machine Learning",15.6,4,2026-06-26
+BI Developer,Company 29,Bengaluru,"SQL, Tableau, Power BI, DAX, Excel",8.3,1,2026-04-30
+Data Scientist,Company 40,Chennai,"Machine Learning, SQL, Python, Statistics, Deep Learning",11.2,1,2026-05-28
+Data Analyst,Company 2,Hyderabad,"Statistics, SQL, Python, Excel",8.9,5,2026-10-03
+Data Scientist,Company 40,Delhi NCR,"Pandas, Deep Learning, Machine Learning",21.1,5,2026-01-10
+Data Engineer,Company 19,Chennai,"Docker, ETL, SQL, Python, AWS",7.9,0,2026-11-13
+ML Engineer,Company 43,Hyderabad,"Docker, Python, AWS",18.4,4,2026-07-04
+Data Analyst,Company 33,Delhi NCR,"Python, Power BI, Excel",7.5,4,2026-06-11
+Data Engineer,Company 3,Chennai,"ETL, SQL, Python, Docker, AWS",8.2,0,2026-06-06
+ML Engineer,Company 23,Delhi NCR,"Docker, Machine Learning, Python, AWS",14.2,3,2026-09-14
+ML Engineer,Company 36,Hyderabad,"Git, Deep Learning, Docker",7.8,0,2026-06-24
+Data Engineer,Company 16,Mumbai,"Python, SQL, AWS, Spark, ETL",12.8,4,2026-06-09
+BI Developer,Company 38,Mumbai,"DAX, Excel, Power BI, SQL",7.7,1,2026-04-14
+Data Scientist,Company 42,Mumbai,"Deep Learning, Pandas, SQL, Statistics",11.3,1,2026-06-12
+Data Analyst,Company 49,Hyderabad,"Tableau, SQL, Excel, Power BI, Statistics",4.9,0,2026-07-31
+Data Engineer,Company 9,Chennai,"AWS, Spark, Python, SQL",6.0,0,2026-11-10
+BI Developer,Company 15,Delhi NCR,"Excel, ETL, Power BI, Tableau",6.0,1,2026-02-10
+Data Engineer,Company 12,Pune,"ETL, Docker, AWS",12.7,3,2026-03-12
+Data Scientist,Company 60,Hyderabad,"SQL, Python, Statistics",9.1,0,2026-04-24
+Data Scientist,Company 45,Hyderabad,"Python, SQL, Statistics",20.3,5,2026-05-07
+Data Engineer,Company 26,Mumbai,"SQL, ETL, AWS, Spark",14.6,3,2026-10-20
+BI Developer,Company 57,Chennai,"Excel, SQL, ETL, Power BI, Tableau",5.8,0,2026-07-22
+Data Analyst,Company 26,Hyderabad,"Power BI, Tableau, SQL, Statistics, Excel",10.8,5,2026-05-27
+Data Engineer,Company 30,Delhi NCR,"AWS, Spark, SQL",8.9,1,2026-09-14
+Data Analyst,Company 27,Hyderabad,"Tableau, Statistics, Excel",8.6,4,2026-04-02
+Data Engineer,Company 45,Delhi NCR,"Docker, Python, AWS, SQL, ETL",14.5,3,2026-03-25
+Data Analyst,Company 34,Delhi NCR,"SQL, Power BI, Python",4.1,0,2026-09-19
+BI Developer,Company 50,Chennai,"DAX, Excel, ETL",6.5,0,2026-10-17
+Data Scientist,Company 20,Hyderabad,"SQL, Deep Learning, Python",17.3,4,2026-08-17
+ML Engineer,Company 1,Pune,"Machine Learning, Python, Git, AWS, Deep Learning",13.0,2,2026-09-13
+BI Developer,Company 38,Delhi NCR,"Excel, DAX, Power BI",7.2,1,2026-07-29
+Data Engineer,Company 57,Mumbai,"ETL, Docker, SQL",8.3,1,2026-11-18
+BI Developer,Company 42,Hyderabad,"SQL, Power BI, Excel",4.8,0,2026-01-17
+BI Developer,Company 12,Chennai,"Tableau, ETL, SQL, DAX, Excel",12.3,4,2026-11-09
+BI Developer,Company 6,Hyderabad,"Excel, Power BI, DAX, Tableau, ETL",5.4,0,2026-07-14
+Data Analyst,Company 8,Delhi NCR,"Tableau, SQL, Python, Excel",6.1,1,2026-06-18
+BI Developer,Company 7,Mumbai,"Excel, Power BI, ETL, Tableau",6.2,0,2026-11-19
+BI Developer,Company 39,Hyderabad,"DAX, Excel, Tableau",10.7,4,2026-10-22
+BI Developer,Company 32,Chennai,"Power BI, Excel, DAX, Tableau",14.8,5,2026-04-30
+ML Engineer,Company 41,Bengaluru,"Python, Git, AWS",21.3,5,2026-04-17
+BI Developer,Company 1,Delhi NCR,"DAX, SQL, Tableau, Power BI",6.5,1,2026-05-25
+ML Engineer,Company 8,Delhi NCR,"Deep Learning, Git, AWS",8.1,0,2026-07-22
+BI Developer,Company 59,Pune,"SQL, Power BI, Excel, DAX, Tableau",14.5,5,2026-11-27
+Data Scientist,Company 60,Delhi NCR,"SQL, Statistics, Machine Learning, Deep Learning",13.6,4,2026-09-24
+ML Engineer,Company 5,Chennai,"Git, Deep Learning, Python, Docker, Machine Learning",14.1,3,2026-01-16
+ML Engineer,Company 12,Mumbai,"Git, AWS, Machine Learning, Deep Learning",15.2,4,2026-06-07
+ML Engineer,Company 24,Pune,"Python, Deep Learning, Docker, Git, Machine Learning",12.0,1,2026-06-04
+Data Scientist,Company 59,Bengaluru,"Machine Learning, SQL, Python, Pandas, Statistics",9.7,1,2026-01-13
+Data Engineer,Company 10,Bengaluru,"Python, Docker, Spark, ETL, AWS",14.1,3,2026-09-22
+Data Scientist,Company 46,Mumbai,"Deep Learning, Python, Statistics",13.9,4,2026-06-09
+Data Analyst,Company 34,Delhi NCR,"Tableau, SQL, Python, Excel, Statistics",4.7,0,2026-01-12
+BI Developer,Company 19,Hyderabad,"ETL, Power BI, Tableau, SQL",7.3,1,2026-08-14
+Data Analyst,Company 40,Mumbai,"Excel, Statistics, Python, SQL",4.3,0,2026-04-16
+BI Developer,Company 37,Chennai,"Excel, Tableau, ETL, SQL",7.7,2,2026-06-09
+BI Developer,Company 31,Delhi NCR,"Excel, DAX, SQL, ETL",4.9,0,2026-07-16
+Data Analyst,Company 40,Hyderabad,"Power BI, Statistics, Excel",9.2,5,2026-04-12
+BI Developer,Company 53,Delhi NCR,"DAX, Excel, Power BI",5.7,0,2026-08-22
+ML Engineer,Company 56,Mumbai,"Git, Docker, AWS, Python, Deep Learning",9.9,1,2026-07-06
+Data Engineer,Company 32,Bengaluru,"Docker, Spark, ETL",14.0,5,2026-02-27
+ML Engineer,Company 33,Bengaluru,"Docker, Machine Learning, Deep Learning, AWS",10.5,1,2026-02-24
+ML Engineer,Company 38,Pune,"Git, Python, Deep Learning, Docker, Machine Learning",15.9,4,2026-05-05
+BI Developer,Company 14,Delhi NCR,"DAX, ETL, SQL",10.5,3,2026-08-11
+BI Developer,Company 48,Delhi NCR,"Excel, Power BI, ETL, Tableau",5.9,0,2026-09-07
+Data Analyst,Company 12,Hyderabad,"Tableau, Power BI, Python, Statistics, SQL",11.4,5,2026-02-05
+BI Developer,Company 32,Delhi NCR,"ETL, Excel, DAX",10.7,3,2026-02-16
+Data Scientist,Company 29,Mumbai,"Pandas, Python, SQL",9.2,1,2026-11-12
+BI Developer,Company 59,Pune,"Power BI, ETL, Tableau, Excel",9.3,2,2026-06-26
+Data Analyst,Company 24,Mumbai,"SQL, Tableau, Power BI, Statistics, Excel",5.0,0,2026-01-01
+BI Developer,Company 45,Mumbai,"SQL, Tableau, ETL, DAX",11.2,4,2026-06-12
+Data Engineer,Company 31,Chennai,"AWS, Docker, Python, Spark",8.1,1,2026-07-16
+ML Engineer,Company 5,Delhi NCR,"Machine Learning, Deep Learning, Git, Python",7.2,0,2026-09-07
+Data Engineer,Company 58,Delhi NCR,"SQL, Python, AWS",17.0,5,2026-08-06
+BI Developer,Company 25,Hyderabad,"DAX, Excel, ETL",11.9,5,2026-08-06
+BI Developer,Company 27,Mumbai,"Excel, DAX, Power BI",8.9,2,2026-01-18
+Data Analyst,Company 10,Delhi NCR,"Power BI, Python, SQL, Tableau, Excel",4.6,0,2026-05-24
+Data Engineer,Company 44,Delhi NCR,"SQL, ETL, Docker, AWS, Python",7.3,0,2026-10-24
+ML Engineer,Company 37,Delhi NCR,"Python, Deep Learning, Git, Machine Learning, AWS",18.5,5,2026-06-30
+ML Engineer,Company 4,Delhi NCR,"Machine Learning, Python, Deep Learning, Docker",12.9,2,2026-03-28
+BI Developer,Company 32,Bengaluru,"ETL, Tableau, SQL",7.6,2,2026-02-09
+ML Engineer,Company 1,Delhi NCR,"Machine Learning, AWS, Deep Learning, Git",11.3,2,2026-03-31
+BI Developer,Company 32,Chennai,"Power BI, DAX, Tableau, SQL, ETL",8.0,1,2026-01-17
+ML Engineer,Company 49,Pune,"Machine Learning, AWS, Git",21.5,5,2026-05-02
+Data Engineer,Company 42,Hyderabad,"Docker, Python, ETL, Spark, AWS",7.8,0,2026-03-01
+Data Analyst,Company 31,Delhi NCR,"Power BI, Statistics, Tableau",7.5,2,2026-09-30
+Data Scientist,Company 34,Pune,"Deep Learning, Statistics, Pandas, SQL",8.3,1,2026-08-18
+Data Engineer,Company 40,Delhi NCR,"Spark, ETL, SQL, AWS, Python",16.3,4,2026-06-21
+ML Engineer,Company 47,Delhi NCR,"Python, Deep Learning, Docker, Machine Learning",11.2,1,2026-04-10
+BI Developer,Company 44,Bengaluru,"ETL, Power BI, Tableau, DAX",6.4,0,2026-01-07
+Data Engineer,Company 15,Delhi NCR,"ETL, SQL, AWS",11.8,3,2026-04-09
+Data Analyst,Company 39,Delhi NCR,"Tableau, SQL, Statistics",4.7,1,2026-03-03
+Data Analyst,Company 19,Pune,"Excel, Power BI, Statistics, SQL, Python",6.9,2,2026-02-08
+Data Engineer,Company 18,Bengaluru,"AWS, Spark, ETL, SQL",6.9,0,2026-06-20
+Data Analyst,Company 60,Chennai,"Python, Excel, Power BI, SQL",10.2,5,2026-04-02
+Data Engineer,Company 40,Delhi NCR,"Python, ETL, AWS",7.8,1,2026-08-15
+ML Engineer,Company 50,Pune,"Python, Git, AWS",10.9,2,2026-09-12
+Data Scientist,Company 10,Delhi NCR,"Deep Learning, Python, Pandas, Machine Learning, SQL",11.3,2,2026-07-20
+BI Developer,Company 26,Delhi NCR,"Excel, DAX, ETL",12.8,4,2026-02-05
+BI Developer,Company 37,Mumbai,"SQL, DAX, Excel",6.6,0,2026-07-03
+ML Engineer,Company 35,Hyderabad,"Deep Learning, Docker, Python, Git, AWS",13.1,3,2026-08-24
+ML Engineer,Company 45,Pune,"Machine Learning, Git, Python, AWS, Docker",14.8,2,2026-11-19
+ML Engineer,Company 13,Bengaluru,"Python, Docker, Machine Learning, Git",9.3,0,2026-10-31
+Data Scientist,Company 2,Bengaluru,"Statistics, Python, Machine Learning, SQL",17.0,5,2026-06-22
+Data Analyst,Company 48,Mumbai,"SQL, Excel, Power BI, Python",4.9,1,2026-02-06
+Data Analyst,Company 45,Delhi NCR,"Excel, Power BI, SQL, Statistics, Tableau",4.7,1,2026-03-30
+Data Analyst,Company 53,Bengaluru,"SQL, Power BI, Excel, Python",3.7,0,2026-11-01
+BI Developer,Company 52,Delhi NCR,"SQL, Power BI, DAX",10.8,3,2026-06-16
+Data Analyst,Company 38,Chennai,"Tableau, Statistics, Excel, Power BI, SQL",4.1,0,2026-03-03
+ML Engineer,Company 29,Chennai,"Docker, Machine Learning, Deep Learning",12.4,1,2026-01-21
+Data Scientist,Company 2,Pune,"Deep Learning, Pandas, Statistics",8.5,1,2026-01-04
+Data Scientist,Company 45,Pune,"Deep Learning, Pandas, Machine Learning",17.1,4,2026-04-16
+Data Scientist,Company 40,Delhi NCR,"Machine Learning, Pandas, Statistics, SQL, Python",8.4,1,2026-04-03
+Data Engineer,Company 13,Bengaluru,"SQL, Spark, ETL, Python, Docker",10.5,1,2026-02-18
+BI Developer,Company 18,Bengaluru,"Excel, ETL, Power BI, DAX",6.5,1,2026-03-18
+Data Engineer,Company 19,Chennai,"Python, Docker, SQL, AWS",12.4,3,2026-06-21
+BI Developer,Company 11,Bengaluru,"SQL, ETL, Excel, Tableau",7.2,1,2026-03-01
+Data Analyst,Company 13,Delhi NCR,"Statistics, Power BI, Python",9.3,4,2026-06-16
+Data Scientist,Company 48,Pune,"Machine Learning, SQL, Python",11.2,1,2026-07-12
+Data Scientist,Company 57,Pune,"Statistics, Pandas, Deep Learning",6.9,0,2026-11-09
+Data Engineer,Company 47,Chennai,"AWS, Spark, Python",17.1,5,2026-05-19
+Data Scientist,Company 8,Pune,"SQL, Python, Pandas, Deep Learning",9.8,1,2026-03-29
+ML Engineer,Company 37,Mumbai,"Deep Learning, AWS, Machine Learning",12.1,1,2026-02-14
+Data Engineer,Company 47,Pune,"AWS, Python, Docker, ETL, Spark",7.8,0,2026-05-07
+Data Scientist,Company 59,Mumbai,"Statistics, Pandas, SQL, Machine Learning",11.3,1,2026-08-02
+Data Analyst,Company 34,Pune,"Power BI, Tableau, SQL",8.7,4,2026-02-20
+Data Engineer,Company 14,Chennai,"Python, SQL, ETL, Spark",13.9,4,2026-05-03
+Data Analyst,Company 55,Mumbai,"Power BI, Python, Excel",10.7,5,2026-01-13
+Data Engineer,Company 46,Delhi NCR,"Python, AWS, Docker, ETL",13.6,5,2026-11-18
+Data Analyst,Company 49,Hyderabad,"Statistics, Python, SQL, Excel",9.3,4,2026-11-10
+BI Developer,Company 57,Bengaluru,"Power BI, SQL, Tableau, DAX, Excel",8.8,3,2026-07-07
+Data Engineer,Company 9,Hyderabad,"SQL, Spark, ETL, Docker, AWS",8.2,1,2026-02-28
+Data Engineer,Company 33,Delhi NCR,"ETL, Python, Docker, AWS, Spark",10.6,2,2026-01-28
+Data Analyst,Company 31,Delhi NCR,"Python, Power BI, Tableau, Statistics",4.4,0,2026-09-30
+ML Engineer,Company 6,Bengaluru,"AWS, Deep Learning, Python, Docker",18.9,5,2026-04-02
+ML Engineer,Company 45,Chennai,"Python, Machine Learning, Deep Learning",8.6,0,2026-04-15
+BI Developer,Company 23,Pune,"SQL, Tableau, DAX, Excel, ETL",12.9,5,2026-11-27
+Data Analyst,Company 27,Mumbai,"Excel, SQL, Tableau, Power BI",7.2,3,2026-11-27
+ML Engineer,Company 37,Chennai,"AWS, Git, Docker, Machine Learning",14.8,2,2026-06-06
+Data Scientist,Company 10,Hyderabad,"SQL, Statistics, Machine Learning, Deep Learning",7.3,0,2026-03-27
+BI Developer,Company 12,Delhi NCR,"ETL, Excel, Tableau",7.7,1,2026-03-20
+Data Scientist,Company 29,Hyderabad,"Python, Deep Learning, Machine Learning",9.5,1,2026-04-16
+BI Developer,Company 35,Chennai,"SQL, Tableau, Excel, ETL, Power BI",13.3,5,2026-03-04
+Data Analyst,Company 1,Delhi NCR,"Power BI, Excel, Statistics, Tableau",5.5,1,2026-09-17
+ML Engineer,Company 22,Delhi NCR,"Git, Deep Learning, Docker, Machine Learning, Python",17.1,5,2026-09-03
+Data Analyst,Company 2,Pune,"Statistics, Tableau, SQL",6.8,2,2026-04-23
+Data Engineer,Company 38,Mumbai,"SQL, Spark, Docker, ETL",8.2,1,2026-05-23
+Data Scientist,Company 33,Pune,"Python, Pandas, Statistics",7.1,0,2026-06-12
+BI Developer,Company 24,Pune,"Excel, SQL, Tableau, Power BI, ETL",11.1,4,2026-05-26
+ML Engineer,Company 48,Pune,"Deep Learning, Docker, Python, AWS",21.7,5,2026-05-28
+Data Scientist,Company 14,Hyderabad,"Statistics, Deep Learning, SQL, Machine Learning, Python",9.8,1,2026-09-26
+ML Engineer,Company 27,Delhi NCR,"AWS, Docker, Python",9.8,0,2026-08-01
+Data Scientist,Company 19,Mumbai,"Statistics, Pandas, SQL, Python, Machine Learning",16.0,4,2026-06-04
+BI Developer,Company 51,Bengaluru,"DAX, Excel, ETL, SQL",5.1,0,2026-06-03
+Data Engineer,Company 32,Delhi NCR,"Docker, Spark, AWS",9.5,1,2026-01-15
+Data Analyst,Company 37,Pune,"Power BI, SQL, Python, Statistics",11.1,5,2026-11-18
+Data Engineer,Company 10,Hyderabad,"SQL, Spark, Docker, Python, AWS",7.1,0,2026-03-11
+ML Engineer,Company 41,Hyderabad,"Python, Deep Learning, AWS",14.8,4,2026-05-30
+BI Developer,Company 39,Chennai,"SQL, Excel, Power BI, Tableau, ETL",5.8,0,2026-06-11
+ML Engineer,Company 53,Chennai,"Git, Deep Learning, Python, AWS",12.7,3,2026-09-23
+ML Engineer,Company 14,Chennai,"Docker, Git, Deep Learning, Python",8.6,0,2026-04-07
+BI Developer,Company 8,Chennai,"ETL, Excel, SQL, Power BI, Tableau",6.6,0,2026-09-03
+ML Engineer,Company 12,Delhi NCR,"Git, Deep Learning, Machine Learning, Docker",14.2,3,2026-03-02
+Data Scientist,Company 9,Chennai,"Deep Learning, SQL, Pandas",10.4,2,2026-02-10
+Data Engineer,Company 13,Bengaluru,"SQL, Docker, ETL, Python, Spark",6.0,0,2026-09-20
+BI Developer,Company 5,Hyderabad,"DAX, SQL, Tableau",6.1,0,2026-02-19
+Data Analyst,Company 6,Chennai,"Excel, Tableau, Statistics, SQL, Power BI",4.8,0,2026-05-23
+BI Developer,Company 7,Mumbai,"Tableau, Power BI, Excel, ETL",6.3,0,2026-09-28
+Data Scientist,Company 60,Chennai,"SQL, Machine Learning, Deep Learning, Pandas, Python",9.0,0,2026-09-01
+ML Engineer,Company 54,Hyderabad,"AWS, Machine Learning, Docker, Deep Learning, Python",12.6,1,2026-08-06
+Data Scientist,Company 8,Mumbai,"SQL, Statistics, Python, Deep Learning, Pandas",15.8,5,2026-07-04
+ML Engineer,Company 25,Hyderabad,"Git, Python, AWS, Machine Learning, Deep Learning",8.5,0,2026-06-09
+Data Engineer,Company 13,Bengaluru,"ETL, AWS, Spark",16.5,4,2026-09-01
+ML Engineer,Company 29,Mumbai,"Python, Docker, Git",18.4,4,2026-02-13
+Data Analyst,Company 5,Hyderabad,"Power BI, Statistics, SQL",6.3,1,2026-06-23
+Data Scientist,Company 49,Delhi NCR,"Statistics, Python, SQL, Deep Learning, Machine Learning",13.0,2,2026-10-31
+ML Engineer,Company 33,Hyderabad,"Docker, Deep Learning, Git, AWS, Machine Learning",17.3,5,2026-08-21
+Data Analyst,Company 41,Chennai,"Python, Power BI, Tableau",4.5,1,2026-01-28
+Data Analyst,Company 10,Hyderabad,"Statistics, SQL, Excel, Power BI",7.9,3,2026-02-19
+Data Analyst,Company 32,Mumbai,"Tableau, Power BI, Statistics, SQL, Excel",9.0,5,2026-06-25
+BI Developer,Company 21,Pune,"SQL, ETL, DAX, Excel, Power BI",12.9,5,2026-01-19
+Data Analyst,Company 28,Chennai,"Tableau, Python, Excel",9.2,5,2026-07-19
+Data Engineer,Company 36,Chennai,"ETL, AWS, Docker",16.4,5,2026-07-20
+ML Engineer,Company 4,Bengaluru,"AWS, Docker, Deep Learning, Machine Learning",15.7,3,2026-03-07
+ML Engineer,Company 25,Bengaluru,"Git, AWS, Python, Deep Learning",14.9,3,2026-07-02
+Data Engineer,Company 38,Bengaluru,"SQL, Python, ETL, Docker",12.4,2,2026-02-03
+ML Engineer,Company 3,Pune,"Deep Learning, Machine Learning, Python",16.1,3,2026-08-05
+BI Developer,Company 21,Pune,"DAX, Tableau, SQL, Excel, Power BI",5.9,0,2026-06-15
+BI Developer,Company 32,Mumbai,"DAX, SQL, Power BI",11.2,3,2026-06-23
+Data Scientist,Company 54,Mumbai,"Machine Learning, Deep Learning, Statistics, Python, SQL",7.1,0,2026-05-16
+Data Analyst,Company 46,Mumbai,"Tableau, Power BI, Excel, Python",3.7,0,2026-06-22
+ML Engineer,Company 14,Hyderabad,"AWS, Git, Docker",19.2,4,2026-11-30
+ML Engineer,Company 17,Mumbai,"Deep Learning, Docker, Git, Python, Machine Learning",17.6,4,2026-10-08
+Data Scientist,Company 14,Delhi NCR,"Deep Learning, Pandas, SQL",20.9,5,2026-08-28
+ML Engineer,Company 24,Pune,"AWS, Git, Docker, Deep Learning, Python",9.5,1,2026-03-19
+ML Engineer,Company 55,Pune,"Docker, Deep Learning, Python, AWS",10.0,1,2026-05-27
+Data Scientist,Company 8,Chennai,"Deep Learning, Pandas, SQL, Statistics",8.9,1,2026-05-06
+ML Engineer,Company 13,Chennai,"Docker, AWS, Git, Machine Learning",7.9,0,2026-01-15
+ML Engineer,Company 47,Pune,"Git, AWS, Machine Learning, Deep Learning",9.4,0,2026-01-29
+Data Analyst,Company 43,Delhi NCR,"Tableau, Python, SQL, Excel",8.6,3,2026-07-23
+Data Scientist,Company 32,Bengaluru,"Python, Pandas, Deep Learning",10.9,2,2026-03-04
+ML Engineer,Company 10,Bengaluru,"AWS, Docker, Machine Learning, Git",9.6,1,2026-05-21
+Data Engineer,Company 45,Bengaluru,"Spark, ETL, SQL, Python",11.9,3,2026-08-05
+Data Engineer,Company 53,Hyderabad,"Python, Spark, Docker, AWS, ETL",10.6,3,2026-11-07
+Data Analyst,Company 41,Delhi NCR,"Statistics, SQL, Excel, Power BI, Python",6.2,2,2026-03-04
+BI Developer,Company 60,Hyderabad,"DAX, ETL, SQL",10.9,4,2026-05-01
+ML Engineer,Company 51,Bengaluru,"Machine Learning, Docker, Deep Learning",16.1,4,2026-02-11
+Data Engineer,Company 57,Bengaluru,"Docker, AWS, Spark, ETL",16.2,4,2026-05-14
+BI Developer,Company 45,Bengaluru,"Tableau, DAX, ETL",14.3,5,2026-11-25
+Data Scientist,Company 21,Mumbai,"Statistics, SQL, Python, Pandas, Deep Learning",10.2,2,2026-03-22
+Data Scientist,Company 56,Delhi NCR,"Deep Learning, SQL, Statistics, Pandas, Machine Learning",15.8,5,2026-03-30
+BI Developer,Company 12,Pune,"Tableau, Power BI, SQL, Excel",11.5,3,2026-10-20
+Data Scientist,Company 30,Chennai,"Python, Pandas, SQL",7.3,0,2026-03-28
+Data Analyst,Company 24,Chennai,"Tableau, Power BI, Python, SQL",5.0,0,2026-03-02
+Data Analyst,Company 15,Delhi NCR,"Tableau, Power BI, Statistics, Python, Excel",3.9,0,2026-05-17
+ML Engineer,Company 53,Hyderabad,"Docker, Git, Machine Learning, AWS, Python",11.7,1,2026-04-07
+Data Engineer,Company 17,Chennai,"AWS, Python, SQL",11.3,2,2026-05-08
+ML Engineer,Company 56,Hyderabad,"Git, Docker, Python, AWS, Machine Learning",12.6,1,2026-07-23
+Data Scientist,Company 4,Hyderabad,"Statistics, Deep Learning, Machine Learning, Python, Pandas",9.1,0,2026-08-30
+ML Engineer,Company 20,Pune,"Git, AWS, Python, Docker, Machine Learning",18.5,4,2026-03-09
+BI Developer,Company 33,Pune,"Excel, Power BI, Tableau",8.3,1,2026-08-28
+Data Scientist,Company 17,Bengaluru,"Machine Learning, Pandas, Statistics",9.3,1,2026-03-07
+Data Engineer,Company 40,Hyderabad,"Docker, Spark, AWS, Python",10.9,2,2026-08-12
+Data Scientist,Company 4,Chennai,"Deep Learning, Statistics, SQL, Machine Learning",15.9,5,2026-04-28
+Data Scientist,Company 28,Bengaluru,"Statistics, Machine Learning, SQL",21.1,5,2026-09-11
+Data Analyst,Company 8,Delhi NCR,"Python, Tableau, Power BI, Excel",11.1,5,2026-03-05
+ML Engineer,Company 48,Mumbai,"Machine Learning, Deep Learning, Git",12.0,1,2026-10-16
+BI Developer,Company 59,Bengaluru,"Excel, SQL, Power BI",10.6,4,2026-09-13
+Data Analyst,Company 38,Bengaluru,"SQL, Python, Statistics, Excel",8.5,3,2026-03-20
+Data Analyst,Company 39,Delhi NCR,"Power BI, Statistics, Tableau",5.4,2,2026-01-23
+BI Developer,Company 52,Delhi NCR,"Tableau, Excel, Power BI, SQL",5.3,0,2026-01-29
+Data Analyst,Company 16,Pune,"Tableau, Power BI, SQL, Excel, Python",4.7,1,2026-04-17
+Data Scientist,Company 32,Pune,"Statistics, Machine Learning, SQL, Python",12.9,2,2026-06-08
+BI Developer,Company 32,Pune,"Tableau, SQL, ETL",8.2,1,2026-09-01
+ML Engineer,Company 28,Delhi NCR,"AWS, Docker, Python, Machine Learning, Deep Learning",10.6,1,2026-01-21
+BI Developer,Company 19,Pune,"DAX, Power BI, Excel, ETL",5.6,0,2026-09-02
+ML Engineer,Company 19,Mumbai,"Machine Learning, Deep Learning, Git",14.8,4,2026-02-09
+Data Analyst,Company 43,Delhi NCR,"SQL, Tableau, Power BI, Excel, Statistics",10.1,5,2026-05-10
+ML Engineer,Company 12,Chennai,"AWS, Python, Git, Docker",22.0,5,2026-01-24
+Data Analyst,Company 49,Delhi NCR,"Statistics, Python, Tableau, Power BI",9.7,5,2026-05-16
+ML Engineer,Company 56,Delhi NCR,"Machine Learning, Git, Python",11.3,2,2026-10-01
+Data Analyst,Company 42,Pune,"Power BI, SQL, Tableau",5.3,1,2026-07-27
+BI Developer,Company 6,Chennai,"DAX, Tableau, Excel, ETL, Power BI",7.6,2,2026-04-08
+Data Analyst,Company 31,Delhi NCR,"Statistics, Excel, SQL",4.8,1,2026-05-04
+Data Engineer,Company 31,Pune,"ETL, Python, SQL, Docker, Spark",7.5,1,2026-03-27
+Data Scientist,Company 38,Chennai,"Deep Learning, Statistics, Pandas, SQL, Python",16.2,5,2026-10-19
+Data Engineer,Company 27,Pune,"Spark, SQL, ETL",15.7,4,2026-11-02
+BI Developer,Company 15,Delhi NCR,"SQL, DAX, Excel, Power BI",11.2,5,2026-01-10
+Data Engineer,Company 8,Pune,"Spark, ETL, SQL, Python, Docker",17.1,5,2026-11-27
+ML Engineer,Company 47,Chennai,"Git, Docker, Python, AWS",12.9,2,2026-08-13
+Data Scientist,Company 57,Hyderabad,"SQL, Pandas, Machine Learning, Statistics, Deep Learning",10.7,1,2026-07-19
+Data Engineer,Company 45,Delhi NCR,"Docker, Spark, AWS, SQL, ETL",9.3,2,2026-09-05
+Data Scientist,Company 51,Pune,"SQL, Deep Learning, Statistics",9.1,0,2026-09-10
+ML Engineer,Company 23,Hyderabad,"Machine Learning, AWS, Python",8.2,0,2026-03-23
+Data Scientist,Company 8,Mumbai,"Python, Deep Learning, Machine Learning, SQL, Pandas",9.0,1,2026-05-13
+ML Engineer,Company 46,Bengaluru,"Python, AWS, Deep Learning, Git",9.9,0,2026-08-13
+Data Engineer,Company 33,Bengaluru,"SQL, ETL, Docker",6.4,0,2026-03-02
+Data Scientist,Company 47,Bengaluru,"SQL, Machine Learning, Statistics, Pandas",15.9,5,2026-07-06
+ML Engineer,Company 50,Bengaluru,"Python, Machine Learning, Docker",15.9,4,2026-08-31
+ML Engineer,Company 46,Pune,"AWS, Machine Learning, Python, Git",14.5,3,2026-05-06
+Data Scientist,Company 58,Pune,"Statistics, SQL, Pandas, Deep Learning, Machine Learning",18.5,4,2026-09-22
+ML Engineer,Company 6,Hyderabad,"Docker, Machine Learning, Python",8.1,0,2026-03-26
+Data Engineer,Company 41,Delhi NCR,"AWS, SQL, Python",7.9,0,2026-09-24
+ML Engineer,Company 59,Hyderabad,"Docker, AWS, Deep Learning, Git",12.7,3,2026-05-24
+BI Developer,Company 45,Hyderabad,"Power BI, DAX, Excel, Tableau, SQL",14.9,5,2026-11-29
+Data Engineer,Company 25,Delhi NCR,"Spark, SQL, ETL",13.7,3,2026-03-06
+BI Developer,Company 49,Delhi NCR,"Tableau, Power BI, SQL, ETL, Excel",9.0,3,2026-01-15
+BI Developer,Company 47,Bengaluru,"Tableau, Power BI, ETL, DAX, Excel",6.4,0,2026-05-13
+BI Developer,Company 37,Delhi NCR,"SQL, ETL, Excel, Power BI",7.2,2,2026-06-23
+Data Scientist,Company 43,Delhi NCR,"Pandas, Deep Learning, SQL, Statistics, Machine Learning",12.2,2,2026-03-13
+Data Engineer,Company 30,Bengaluru,"Docker, Python, SQL, ETL, AWS",11.2,3,2026-08-06
+Data Engineer,Company 31,Chennai,"SQL, Docker, AWS",8.9,1,2026-07-09
+BI Developer,Company 41,Pune,"Excel, ETL, DAX, Power BI",15.3,5,2026-09-08
+Data Engineer,Company 46,Pune,"Python, ETL, Docker",14.3,5,2026-09-20
+BI Developer,Company 3,Delhi NCR,"ETL, Power BI, DAX",11.6,5,2026-10-14
+ML Engineer,Company 24,Mumbai,"AWS, Docker, Python",8.0,0,2026-09-25
+Data Scientist,Company 19,Pune,"Machine Learning, Deep Learning, Pandas",10.0,2,2026-03-15
+Data Scientist,Company 53,Delhi NCR,"Statistics, Python, Machine Learning, SQL, Pandas",9.9,1,2026-03-04
+BI Developer,Company 37,Pune,"SQL, ETL, DAX, Power BI",9.9,2,2026-07-13
+Data Engineer,Company 43,Pune,"ETL, Python, Docker, Spark, AWS",14.4,5,2026-06-16
+Data Analyst,Company 22,Mumbai,"Statistics, Tableau, Power BI, Excel, SQL",7.4,4,2026-08-15
+ML Engineer,Company 42,Mumbai,"Python, Machine Learning, Git, Deep Learning, AWS",7.4,0,2026-11-13
+BI Developer,Company 43,Mumbai,"SQL, Excel, Power BI, DAX, ETL",5.1,0,2026-01-10
+ML Engineer,Company 52,Mumbai,"Machine Learning, AWS, Docker",8.9,0,2026-07-25
+BI Developer,Company 12,Pune,"DAX, SQL, Tableau",9.8,4,2026-09-28
+ML Engineer,Company 19,Chennai,"Deep Learning, Python, AWS, Docker",9.7,1,2026-02-15
+Data Scientist,Company 12,Bengaluru,"Statistics, SQL, Python, Machine Learning",15.0,3,2026-06-02
+Data Engineer,Company 17,Pune,"Spark, Python, AWS",14.6,3,2026-03-03
+Data Analyst,Company 33,Mumbai,"Excel, Tableau, Statistics",9.5,5,2026-02-28
+ML Engineer,Company 31,Bengaluru,"Deep Learning, Docker, AWS",8.3,0,2026-04-30
+Data Analyst,Company 20,Mumbai,"Tableau, Statistics, SQL, Power BI",5.2,1,2026-02-12
+BI Developer,Company 35,Pune,"Power BI, Tableau, ETL",8.4,1,2026-10-12
+Data Engineer,Company 1,Bengaluru,"SQL, AWS, Spark",10.4,1,2026-09-04
+ML Engineer,Company 3,Chennai,"Deep Learning, Docker, Git, AWS, Python",14.1,2,2026-10-16
+Data Analyst,Company 57,Pune,"SQL, Power BI, Statistics, Tableau",5.9,2,2026-09-16
+ML Engineer,Company 22,Chennai,"Deep Learning, Git, Docker, Machine Learning, Python",15.0,3,2026-11-03
+ML Engineer,Company 1,Bengaluru,"Git, Machine Learning, Python",20.8,5,2026-07-31
+BI Developer,Company 35,Bengaluru,"ETL, DAX, Excel, Tableau, SQL",6.5,0,2026-08-16
+Data Analyst,Company 54,Delhi NCR,"Power BI, Tableau, Python, Excel",6.3,1,2026-03-05
+Data Engineer,Company 49,Hyderabad,"Python, AWS, SQL, ETL",7.6,0,2026-07-03
+Data Scientist,Company 32,Hyderabad,"Pandas, Machine Learning, SQL",8.4,1,2026-09-10
+BI Developer,Company 56,Hyderabad,"SQL, Power BI, DAX",5.9,0,2026-09-10
+Data Scientist,Company 9,Hyderabad,"SQL, Pandas, Deep Learning, Python, Machine Learning",9.1,0,2026-04-27
+BI Developer,Company 1,Pune,"Tableau, Power BI, SQL, ETL, Excel",13.8,5,2026-11-29
+Data Analyst,Company 32,Hyderabad,"Power BI, Statistics, Python, SQL",9.9,5,2026-01-23
+Data Scientist,Company 1,Pune,"Machine Learning, Statistics, Pandas",12.5,3,2026-02-11
+BI Developer,Company 59,Chennai,"ETL, Power BI, DAX",5.1,0,2026-06-18
+ML Engineer,Company 28,Bengaluru,"Git, Python, AWS",20.3,5,2026-11-17
+ML Engineer,Company 54,Bengaluru,"Machine Learning, Python, Docker, AWS",16.9,3,2026-09-24
+Data Scientist,Company 41,Pune,"Pandas, Deep Learning, Statistics",8.1,0,2026-02-13
+Data Analyst,Company 4,Pune,"Power BI, Python, SQL",4.6,1,2026-11-09
+Data Engineer,Company 55,Pune,"SQL, Docker, ETL",10.5,2,2026-11-13
+Data Engineer,Company 25,Pune,"ETL, Docker, SQL",18.1,5,2026-11-14
+BI Developer,Company 38,Chennai,"Tableau, SQL, DAX",8.8,3,2026-01-07
+BI Developer,Company 23,Pune,"SQL, Excel, Power BI, Tableau, ETL",8.6,2,2026-11-14
+Data Engineer,Company 9,Hyderabad,"Python, Docker, SQL",7.4,0,2026-09-20
+ML Engineer,Company 20,Mumbai,"AWS, Git, Machine Learning, Python",18.6,5,2026-07-08
+Data Analyst,Company 23,Chennai,"Tableau, Excel, SQL, Power BI, Python",10.2,4,2026-11-24
+Data Scientist,Company 39,Delhi NCR,"Machine Learning, SQL, Statistics",17.0,5,2026-10-24
+BI Developer,Company 7,Pune,"Excel, Tableau, DAX, Power BI",8.1,1,2026-01-22
+Data Engineer,Company 40,Chennai,"SQL, Python, ETL",14.9,5,2026-06-19
+Data Engineer,Company 1,Bengaluru,"AWS, Python, SQL",12.1,3,2026-10-12
+Data Analyst,Company 3,Bengaluru,"Python, Power BI, Excel",6.8,3,2026-05-26
+Data Scientist,Company 12,Chennai,"Machine Learning, SQL, Deep Learning",8.3,1,2026-05-15
+Data Analyst,Company 22,Chennai,"Statistics, Excel, Power BI",4.0,0,2026-05-03
+ML Engineer,Company 8,Chennai,"Git, Machine Learning, Docker, Deep Learning",9.7,0,2026-03-08
+Data Scientist,Company 39,Pune,"Pandas, Statistics, Machine Learning",16.3,3,2026-05-06
+Data Analyst,Company 4,Delhi NCR,"Tableau, Excel, Python, SQL, Statistics",6.0,1,2026-03-06
+BI Developer,Company 33,Pune,"DAX, Power BI, SQL, Excel, ETL",7.8,1,2026-11-27
+BI Developer,Company 46,Hyderabad,"DAX, Excel, ETL, SQL",10.3,3,2026-09-05
+Data Engineer,Company 14,Chennai,"Spark, ETL, AWS, Docker",8.1,0,2026-08-20
+Data Scientist,Company 60,Hyderabad,"SQL, Machine Learning, Statistics, Deep Learning",9.1,1,2026-02-13
+Data Scientist,Company 38,Bengaluru,"Machine Learning, Statistics, Deep Learning",9.8,1,2026-11-15
+ML Engineer,Company 52,Pune,"Docker, Git, AWS, Machine Learning",14.3,3,2026-07-15
+Data Analyst,Company 23,Bengaluru,"Power BI, Excel, Python",4.0,0,2026-09-14
+BI Developer,Company 5,Hyderabad,"ETL, SQL, Tableau, Excel, DAX",4.8,0,2026-04-13
+ML Engineer,Company 48,Delhi NCR,"Git, Deep Learning, AWS",14.6,2,2026-04-08
+BI Developer,Company 50,Hyderabad,"ETL, Excel, Tableau",5.3,0,2026-06-27
+Data Engineer,Company 56,Pune,"ETL, SQL, AWS, Spark",8.2,1,2026-04-18
+Data Engineer,Company 22,Bengaluru,"ETL, Docker, AWS",15.4,5,2026-04-07
+Data Engineer,Company 9,Mumbai,"AWS, Python, Docker, ETL, SQL",14.3,3,2026-06-06
+Data Analyst,Company 28,Delhi NCR,"Statistics, Python, Tableau, SQL",9.5,4,2026-10-03
+ML Engineer,Company 22,Mumbai,"AWS, Python, Git, Docker",11.3,1,2026-11-05
+BI Developer,Company 13,Pune,"DAX, ETL, Power BI, Excel, SQL",10.1,4,2026-10-19
+Data Engineer,Company 53,Delhi NCR,"Spark, SQL, Python, ETL, Docker",7.4,0,2026-01-14
+Data Scientist,Company 15,Hyderabad,"Python, Statistics, Machine Learning",10.5,1,2026-02-05
+Data Engineer,Company 21,Pune,"Spark, ETL, SQL",8.7,1,2026-02-26
+Data Scientist,Company 56,Chennai,"Statistics, Deep Learning, Python, SQL, Pandas",9.3,1,2026-09-01
+Data Scientist,Company 13,Bengaluru,"Pandas, Machine Learning, SQL, Deep Learning, Statistics",14.0,2,2026-08-17
+Data Analyst,Company 30,Pune,"Tableau, Excel, Python, Power BI",10.1,5,2026-02-16
+ML Engineer,Company 16,Chennai,"Docker, Deep Learning, AWS, Machine Learning, Python",19.9,4,2026-08-10
+Data Engineer,Company 16,Chennai,"Docker, Python, SQL, ETL",6.6,0,2026-11-18
+BI Developer,Company 49,Mumbai,"ETL, SQL, Power BI, DAX",10.1,4,2026-07-08
+Data Analyst,Company 11,Hyderabad,"Tableau, Python, Power BI",8.9,5,2026-01-23
+Data Engineer,Company 48,Pune,"SQL, AWS, ETL",14.3,3,2026-07-23
+Data Analyst,Company 43,Delhi NCR,"Python, SQL, Excel",7.5,3,2026-08-25
+Data Analyst,Company 31,Hyderabad,"Tableau, Excel, Power BI",6.0,1,2026-03-29
+Data Analyst,Company 5,Delhi NCR,"SQL, Excel, Python, Statistics, Tableau",5.9,1,2026-05-20
+Data Scientist,Company 58,Delhi NCR,"Machine Learning, SQL, Pandas, Deep Learning",8.0,0,2026-08-15
+Data Analyst,Company 4,Mumbai,"Tableau, SQL, Power BI, Python, Excel",8.2,5,2026-07-13
+Data Scientist,Company 2,Pune,"Machine Learning, SQL, Pandas",6.6,0,2026-01-08
+ML Engineer,Company 52,Delhi NCR,"Git, Python, Machine Learning",7.6,0,2026-03-27
+Data Analyst,Company 40,Chennai,"Tableau, SQL, Python, Excel",6.2,1,2026-07-22
+Data Engineer,Company 21,Chennai,"Python, Docker, SQL",10.6,3,2026-06-11
+Data Analyst,Company 42,Mumbai,"Excel, Power BI, Statistics, SQL",6.2,2,2026-02-04
+Data Scientist,Company 17,Bengaluru,"Machine Learning, Pandas, Statistics, Python",10.3,1,2026-11-20
+Data Engineer,Company 5,Hyderabad,"Docker, Python, Spark, SQL, ETL",13.7,5,2026-10-27
+Data Engineer,Company 40,Bengaluru,"ETL, Python, SQL, AWS",6.7,0,2026-08-08
+Data Scientist,Company 13,Chennai,"Python, Deep Learning, SQL, Statistics, Machine Learning",11.4,2,2026-11-25
+Data Analyst,Company 9,Hyderabad,"Statistics, Tableau, Power BI",7.2,3,2026-01-21
+BI Developer,Company 22,Chennai,"ETL, Tableau, SQL, DAX",9.1,3,2026-01-28
+Data Scientist,Company 29,Delhi NCR,"Deep Learning, SQL, Statistics, Machine Learning, Pandas",8.2,1,2026-09-09
+Data Analyst,Company 6,Chennai,"SQL, Excel, Tableau",5.6,1,2026-04-15
+Data Scientist,Company 16,Pune,"Python, Statistics, Pandas, SQL, Deep Learning",8.8,1,2026-05-08
+ML Engineer,Company 6,Hyderabad,"AWS, Docker, Machine Learning, Git",19.0,5,2026-03-27
+Data Engineer,Company 2,Pune,"AWS, ETL, Docker, SQL",16.0,5,2026-02-12
+ML Engineer,Company 20,Pune,"AWS, Machine Learning, Git, Docker, Deep Learning",18.2,5,2026-10-15
+BI Developer,Company 13,Chennai,"SQL, Tableau, Power BI, Excel",15.0,5,2026-01-03
+Data Analyst,Company 48,Hyderabad,"Statistics, Python, Power BI, Excel, Tableau",8.4,4,2026-06-07
+BI Developer,Company 60,Mumbai,"DAX, SQL, Excel",10.3,4,2026-08-12
+ML Engineer,Company 42,Pune,"Deep Learning, AWS, Docker, Git, Machine Learning",9.9,0,2026-05-07
+Data Scientist,Company 17,Mumbai,"Python, Machine Learning, Deep Learning, Pandas",9.8,1,2026-03-17
+ML Engineer,Company 8,Bengaluru,"AWS, Git, Machine Learning",9.0,0,2026-07-16
+Data Engineer,Company 17,Delhi NCR,"ETL, SQL, Python, AWS, Docker",13.6,4,2026-09-30
+Data Engineer,Company 18,Delhi NCR,"Spark, AWS, SQL, ETL, Python",8.1,1,2026-07-23
+ML Engineer,Company 5,Delhi NCR,"Machine Learning, Docker, Python",8.4,0,2026-08-02
+ML Engineer,Company 13,Pune,"Docker, Machine Learning, AWS, Git, Python",9.6,1,2026-02-26
+Data Engineer,Company 17,Pune,"Python, Docker, ETL, SQL, Spark",8.8,1,2026-11-16
+Data Analyst,Company 18,Bengaluru,"Excel, SQL, Python, Tableau, Statistics",4.1,0,2026-10-27
+Data Scientist,Company 49,Bengaluru,"Statistics, Python, Pandas, Deep Learning",12.6,2,2026-01-22
+Data Analyst,Company 60,Pune,"Tableau, SQL, Power BI",6.5,2,2026-06-22
+BI Developer,Company 24,Delhi NCR,"Tableau, ETL, Excel, Power BI",7.0,1,2026-11-09
+Data Analyst,Company 47,Chennai,"Python, SQL, Tableau, Excel",7.3,4,2026-03-04
+BI Developer,Company 33,Pune,"ETL, Power BI, Tableau, Excel",13.8,5,2026-01-02
+ML Engineer,Company 44,Pune,"Git, Deep Learning, Python",13.9,3,2026-09-06
+Data Engineer,Company 47,Pune,"ETL, SQL, Spark, Python, AWS",6.7,0,2026-04-10
+Data Scientist,Company 20,Delhi NCR,"Pandas, Deep Learning, Python, Statistics, SQL",9.2,0,2026-08-28
+Data Scientist,Company 11,Delhi NCR,"Python, Statistics, SQL, Deep Learning",10.6,1,2026-02-24
+Data Engineer,Company 47,Hyderabad,"SQL, Python, Spark, ETL, AWS",9.5,1,2026-03-05
+Data Scientist,Company 60,Mumbai,"Deep Learning, Statistics, Python, Machine Learning, SQL",10.8,1,2026-11-04
+Data Analyst,Company 15,Hyderabad,"Python, Power BI, Tableau, Statistics, Excel",4.7,1,2026-02-14
+Data Analyst,Company 37,Hyderabad,"Python, Tableau, Excel",3.8,0,2026-06-10
+Data Engineer,Company 28,Hyderabad,"Docker, SQL, Spark, ETL, AWS",15.9,4,2026-03-06
+BI Developer,Company 35,Pune,"Excel, ETL, Power BI, SQL, DAX",5.4,0,2026-06-01
+Data Scientist,Company 10,Delhi NCR,"Deep Learning, Statistics, SQL, Machine Learning",12.6,2,2026-01-18
+BI Developer,Company 41,Chennai,"Tableau, Excel, SQL, Power BI",13.1,5,2026-07-12
+Data Analyst,Company 60,Chennai,"Excel, Statistics, Tableau, Python",4.8,0,2026-07-20
+ML Engineer,Company 23,Pune,"Machine Learning, Python, Docker, Git, Deep Learning",18.9,5,2026-09-28
+ML Engineer,Company 21,Mumbai,"Git, Machine Learning, Docker, Python",12.2,1,2026-01-28
+ML Engineer,Company 19,Chennai,"Git, Machine Learning, AWS, Docker",17.7,5,2026-04-11
+Data Analyst,Company 25,Pune,"Statistics, Tableau, SQL, Python",5.7,1,2026-03-28
+Data Analyst,Company 8,Mumbai,"Python, Power BI, Excel",4.5,0,2026-10-31
+Data Engineer,Company 8,Chennai,"Docker, AWS, Python",6.9,0,2026-06-04
+BI Developer,Company 56,Delhi NCR,"ETL, DAX, SQL",12.6,5,2026-11-20
+Data Engineer,Company 32,Delhi NCR,"SQL, Docker, ETL, AWS",7.6,0,2026-09-18
+Data Scientist,Company 45,Delhi NCR,"Pandas, Deep Learning, Statistics",10.3,2,2026-10-31
+Data Scientist,Company 7,Hyderabad,"Statistics, Deep Learning, Machine Learning, Pandas",8.4,1,2026-10-03
+Data Scientist,Company 5,Mumbai,"Deep Learning, Python, Statistics, Machine Learning",20.1,5,2026-10-03
+Data Analyst,Company 1,Mumbai,"Statistics, SQL, Excel",5.3,1,2026-06-10
+Data Analyst,Company 6,Mumbai,"Excel, Tableau, Statistics",5.0,1,2026-01-18
+Data Analyst,Company 28,Delhi NCR,"Tableau, Python, Statistics",4.5,1,2026-06-03
+Data Analyst,Company 34,Hyderabad,"Python, Tableau, Power BI, SQL, Excel",7.9,3,2026-09-19
+Data Scientist,Company 20,Chennai,"Python, Deep Learning, SQL, Pandas, Machine Learning",11.5,1,2026-11-05
+BI Developer,Company 47,Mumbai,"Excel, Tableau, ETL",7.0,1,2026-10-09
+ML Engineer,Company 17,Delhi NCR,"Docker, Machine Learning, Git, AWS",8.4,0,2026-03-15
+BI Developer,Company 37,Delhi NCR,"SQL, Tableau, Power BI",10.7,3,2026-09-19
+BI Developer,Company 25,Bengaluru,"DAX, Power BI, Tableau",13.5,4,2026-05-07
+Data Analyst,Company 5,Hyderabad,"SQL, Tableau, Statistics, Python",9.2,4,2026-07-05
+ML Engineer,Company 25,Chennai,"Machine Learning, Git, Deep Learning, Python",8.3,0,2026-02-23
+Data Analyst,Company 34,Hyderabad,"Tableau, Python, Power BI",4.6,0,2026-05-25
+BI Developer,Company 49,Pune,"Excel, SQL, ETL, DAX",9.1,3,2026-09-30
+BI Developer,Company 43,Chennai,"DAX, ETL, Power BI, Excel, SQL",6.3,1,2026-10-18
+ML Engineer,Company 46,Pune,"Git, Deep Learning, Machine Learning",15.6,4,2026-07-01
+Data Engineer,Company 41,Bengaluru,"Spark, Docker, AWS, ETL, SQL",12.5,2,2026-07-28
+ML Engineer,Company 6,Chennai,"Git, Python, AWS",11.1,1,2026-02-13
+ML Engineer,Company 32,Mumbai,"Docker, Python, Git, Deep Learning, AWS",20.9,5,2026-09-30
+Data Analyst,Company 46,Pune,"SQL, Tableau, Excel, Python",4.6,0,2026-06-26
+Data Scientist,Company 44,Mumbai,"Deep Learning, Pandas, Python, Machine Learning, SQL",11.3,1,2026-03-31
+Data Analyst,Company 32,Pune,"Excel, Tableau, Python, SQL",7.8,4,2026-02-27
+ML Engineer,Company 19,Hyderabad,"Machine Learning, AWS, Python, Git, Deep Learning",17.8,5,2026-11-20
+BI Developer,Company 4,Hyderabad,"Power BI, Tableau, SQL, ETL",10.9,5,2026-08-24
+ML Engineer,Company 26,Hyderabad,"Deep Learning, Python, AWS, Machine Learning",9.0,1,2026-08-09
+Data Engineer,Company 8,Pune,"SQL, ETL, Python",12.1,4,2026-05-09
+Data Scientist,Company 58,Chennai,"Statistics, Machine Learning, Pandas, SQL",16.2,4,2026-05-18
+Data Analyst,Company 48,Pune,"Statistics, Power BI, Excel, SQL",6.3,3,2026-04-12
+Data Analyst,Company 27,Delhi NCR,"Python, SQL, Excel",8.2,4,2026-01-17
+Data Scientist,Company 36,Pune,"SQL, Statistics, Machine Learning, Python, Deep Learning",19.9,5,2026-03-07
+ML Engineer,Company 51,Bengaluru,"AWS, Docker, Machine Learning, Python",7.5,0,2026-06-26
+BI Developer,Company 28,Mumbai,"ETL, Power BI, SQL",11.0,3,2026-08-11
+Data Engineer,Company 40,Chennai,"Spark, AWS, SQL, Python",9.7,1,2026-04-06
+Data Scientist,Company 13,Pune,"Python, Machine Learning, SQL, Pandas",17.1,4,2026-02-22
+BI Developer,Company 26,Bengaluru,"Power BI, ETL, Excel, SQL, Tableau",6.7,1,2026-04-09
+Data Scientist,Company 25,Pune,"Python, Pandas, SQL, Deep Learning",8.0,0,2026-11-21
+Data Scientist,Company 33,Pune,"Machine Learning, Statistics, Pandas",8.3,0,2026-06-05
+Data Analyst,Company 16,Hyderabad,"Python, Statistics, Tableau, Power BI",9.9,4,2026-04-04
+Data Analyst,Company 31,Hyderabad,"SQL, Python, Excel",7.4,2,2026-02-21
+Data Engineer,Company 20,Bengaluru,"Spark, AWS, Docker",11.0,3,2026-01-07
+BI Developer,Company 16,Delhi NCR,"Tableau, ETL, Excel",9.4,3,2026-10-27
+Data Engineer,Company 38,Delhi NCR,"SQL, Python, Docker",8.0,0,2026-04-09
+Data Engineer,Company 47,Pune,"SQL, ETL, Spark",12.7,2,2026-04-14
+BI Developer,Company 58,Mumbai,"Power BI, SQL, ETL, Excel, DAX",10.1,2,2026-07-07
+Data Engineer,Company 34,Mumbai,"Docker, SQL, AWS, ETL, Python",16.0,4,2026-03-27
+BI Developer,Company 51,Delhi NCR,"ETL, Power BI, Tableau, SQL",5.1,0,2026-07-23
+Data Engineer,Company 36,Pune,"ETL, Docker, SQL, AWS, Python",14.1,4,2026-05-20
+Data Scientist,Company 57,Mumbai,"Python, SQL, Pandas",7.8,0,2026-09-26
+ML Engineer,Company 11,Chennai,"Machine Learning, Deep Learning, AWS, Docker",7.3,0,2026-05-02
+ML Engineer,Company 18,Bengaluru,"Git, Machine Learning, Deep Learning",11.4,1,2026-05-08
+Data Scientist,Company 6,Delhi NCR,"Python, Deep Learning, Machine Learning, Statistics, SQL",15.8,3,2026-05-16
+Data Scientist,Company 53,Hyderabad,"Pandas, Machine Learning, Deep Learning, Python",7.1,0,2026-05-24
+Data Scientist,Company 42,Hyderabad,"Python, Pandas, Deep Learning, Machine Learning",18.0,4,2026-11-21
+BI Developer,Company 38,Delhi NCR,"Power BI, DAX, ETL, Excel, Tableau",8.0,1,2026-07-22
+Data Scientist,Company 6,Pune,"SQL, Statistics, Machine Learning, Python",16.1,5,2026-04-05
+Data Scientist,Company 2,Hyderabad,"Pandas, Statistics, SQL",10.6,2,2026-04-01
+Data Engineer,Company 16,Pune,"ETL, Python, SQL, AWS, Spark",16.6,4,2026-07-26
+Data Analyst,Company 25,Bengaluru,"Tableau, Excel, SQL, Python, Power BI",7.6,4,2026-01-07
+Data Analyst,Company 41,Mumbai,"Excel, SQL, Python",4.5,1,2026-01-05
+Data Analyst,Company 49,Mumbai,"Statistics, Python, SQL, Power BI, Tableau",11.2,5,2026-03-25
+ML Engineer,Company 41,Mumbai,"Docker, Machine Learning, AWS, Python",11.4,2,2026-01-23
+Data Analyst,Company 2,Chennai,"Python, SQL, Power BI, Tableau, Statistics",5.3,1,2026-03-17
+ML Engineer,Company 11,Bengaluru,"Deep Learning, Machine Learning, Docker, Git, Python",17.8,5,2026-05-25
+ML Engineer,Company 60,Bengaluru,"AWS, Deep Learning, Python",17.3,3,2026-11-06
+Data Scientist,Company 44,Pune,"Statistics, Pandas, Machine Learning",8.7,1,2026-06-04
+BI Developer,Company 60,Hyderabad,"Tableau, SQL, ETL, Power BI",11.2,3,2026-02-09
+Data Analyst,Company 25,Pune,"Statistics, Excel, Python",5.8,1,2026-09-02
+Data Analyst,Company 6,Hyderabad,"Tableau, Power BI, Python",6.3,1,2026-04-04
+Data Engineer,Company 39,Delhi NCR,"Spark, AWS, ETL, Python",13.7,4,2026-05-06
+Data Engineer,Company 25,Bengaluru,"ETL, AWS, Docker, Spark",9.3,1,2026-08-04
+BI Developer,Company 14,Bengaluru,"ETL, Power BI, SQL, DAX, Excel",5.5,0,2026-08-31
+Data Scientist,Company 19,Pune,"Python, Machine Learning, Pandas",8.7,1,2026-10-10
+Data Engineer,Company 8,Delhi NCR,"Python, Docker, SQL",9.6,1,2026-07-13
+Data Analyst,Company 31,Mumbai,"Power BI, Python, SQL, Tableau, Statistics",4.8,0,2026-01-16
+Data Scientist,Company 37,Pune,"SQL, Python, Deep Learning, Pandas",6.9,0,2026-04-04
+Data Engineer,Company 29,Delhi NCR,"Python, ETL, Spark, Docker, AWS",13.6,3,2026-05-27
+Data Analyst,Company 1,Pune,"SQL, Statistics, Excel",6.0,1,2026-08-21
+BI Developer,Company 60,Chennai,"Tableau, Excel, ETL, DAX, SQL",10.7,4,2026-02-17
+BI Developer,Company 15,Pune,"Power BI, ETL, DAX, Tableau",5.1,0,2026-10-14
+BI Developer,Company 42,Delhi NCR,"ETL, DAX, Excel",9.8,3,2026-07-14
+Data Scientist,Company 7,Bengaluru,"Machine Learning, Statistics, SQL",10.2,2,2026-11-05
+ML Engineer,Company 5,Chennai,"Machine Learning, Deep Learning, Git",8.9,0,2026-06-08
+Data Scientist,Company 37,Pune,"SQL, Python, Deep Learning, Statistics, Pandas",6.7,0,2026-06-11
+Data Analyst,Company 21,Pune,"SQL, Python, Tableau, Excel",5.8,1,2026-03-08
+Data Analyst,Company 2,Mumbai,"Power BI, Tableau, SQL, Python",6.0,1,2026-09-02
+BI Developer,Company 6,Delhi NCR,"Tableau, Power BI, Excel",11.3,5,2026-04-29
+Data Scientist,Company 51,Chennai,"Deep Learning, SQL, Pandas, Machine Learning, Statistics",17.0,5,2026-07-04
+BI Developer,Company 10,Mumbai,"SQL, DAX, Power BI, ETL",6.0,0,2026-09-12
+Data Analyst,Company 7,Pune,"Excel, Python, SQL",9.2,5,2026-06-01
+Data Scientist,Company 6,Bengaluru,"Machine Learning, Pandas, Deep Learning",12.4,3,2026-08-24
+ML Engineer,Company 3,Hyderabad,"Deep Learning, Docker, Machine Learning, Python",22.1,5,2026-07-25
+Data Engineer,Company 6,Delhi NCR,"Docker, Python, AWS, ETL, Spark",12.3,3,2026-08-19
+ML Engineer,Company 10,Bengaluru,"Python, AWS, Git, Deep Learning, Docker",8.0,0,2026-03-23
+BI Developer,Company 23,Pune,"SQL, Power BI, DAX, Excel",5.7,0,2026-10-01
+Data Engineer,Company 50,Pune,"SQL, Python, Docker",13.1,4,2026-06-18
+Data Analyst,Company 8,Hyderabad,"Python, Tableau, Power BI, SQL",9.7,5,2026-10-07
+Data Scientist,Company 39,Pune,"SQL, Deep Learning, Machine Learning, Statistics",6.7,0,2026-07-05
+Data Engineer,Company 18,Hyderabad,"Python, SQL, Docker, ETL",15.2,4,2026-02-12
+Data Scientist,Company 56,Delhi NCR,"Machine Learning, Statistics, Python",11.8,2,2026-08-03
+BI Developer,Company 6,Pune,"ETL, Tableau, Power BI",5.4,0,2026-06-02
+Data Scientist,Company 35,Delhi NCR,"Machine Learning, Statistics, Pandas",19.8,5,2026-08-12
+ML Engineer,Company 47,Delhi NCR,"AWS, Docker, Python, Deep Learning, Git",8.8,0,2026-03-16
+ML Engineer,Company 32,Hyderabad,"Git, Deep Learning, Python, Docker, Machine Learning",9.4,1,2026-07-28
+ML Engineer,Company 3,Chennai,"Git, Python, Docker, AWS, Machine Learning",9.3,0,2026-04-07
+Data Engineer,Company 13,Delhi NCR,"ETL, Python, AWS, SQL, Docker",9.3,1,2026-01-08
+ML Engineer,Company 45,Pune,"Python, Deep Learning, AWS, Docker",9.0,0,2026-08-22
+Data Engineer,Company 8,Chennai,"Spark, Docker, AWS, ETL",12.5,3,2026-07-11
+Data Scientist,Company 41,Hyderabad,"Pandas, SQL, Statistics, Deep Learning, Machine Learning",17.1,4,2026-02-20
+Data Analyst,Company 32,Delhi NCR,"SQL, Statistics, Power BI",4.7,0,2026-10-06
+Data Analyst,Company 14,Chennai,"Power BI, Tableau, SQL, Python, Excel",9.6,4,2026-10-10
+Data Engineer,Company 51,Pune,"Python, AWS, SQL",12.3,3,2026-11-27
+Data Engineer,Company 57,Delhi NCR,"Spark, Python, Docker",10.0,2,2026-08-01
+Data Scientist,Company 10,Hyderabad,"Statistics, Python, Pandas",8.8,0,2026-09-23
+BI Developer,Company 13,Mumbai,"Tableau, Power BI, DAX, SQL",12.2,4,2026-01-27
+BI Developer,Company 34,Chennai,"Power BI, DAX, ETL, Excel",10.0,3,2026-02-20
+Data Scientist,Company 21,Chennai,"Python, Pandas, Statistics, Machine Learning, SQL",8.5,1,2026-01-14
+Data Engineer,Company 40,Delhi NCR,"Docker, ETL, Python",7.3,0,2026-02-10
+BI Developer,Company 12,Chennai,"SQL, Power BI, DAX, Tableau",10.7,3,2026-04-24
+ML Engineer,Company 43,Bengaluru,"AWS, Machine Learning, Docker",12.0,2,2026-03-15
+Data Analyst,Company 10,Hyderabad,"Tableau, SQL, Statistics, Excel, Power BI",4.0,0,2026-04-03
+Data Analyst,Company 7,Pune,"Power BI, Python, Excel",9.6,4,2026-07-31
+Data Analyst,Company 25,Hyderabad,"Statistics, SQL, Excel, Python",9.1,4,2026-08-19
+Data Scientist,Company 8,Hyderabad,"Machine Learning, Python, SQL",9.2,0,2026-09-05
+BI Developer,Company 13,Mumbai,"Excel, SQL, Power BI, Tableau, DAX",4.8,0,2026-01-12
+BI Developer,Company 21,Chennai,"Power BI, ETL, Tableau, SQL, DAX",5.2,0,2026-03-06
+ML Engineer,Company 30,Delhi NCR,"Docker, Machine Learning, Python, AWS",14.4,2,2026-08-12
+BI Developer,Company 26,Bengaluru,"Power BI, Tableau, ETL, SQL",8.9,2,2026-10-28
+ML Engineer,Company 28,Mumbai,"Machine Learning, Docker, AWS",21.3,5,2026-06-13
+BI Developer,Company 37,Hyderabad,"Excel, DAX, ETL",6.9,1,2026-11-20
+Data Analyst,Company 19,Mumbai,"Excel, SQL, Python, Power BI",9.7,4,2026-11-27
+BI Developer,Company 28,Chennai,"DAX, SQL, Excel, ETL",9.7,3,2026-02-07
+Data Scientist,Company 21,Delhi NCR,"Machine Learning, Deep Learning, SQL, Statistics, Python",6.6,0,2026-06-18
+Data Scientist,Company 25,Hyderabad,"Pandas, Machine Learning, SQL, Deep Learning",8.2,0,2026-09-27
+Data Scientist,Company 44,Pune,"Pandas, Machine Learning, Python",15.0,4,2026-06-13
+Data Scientist,Company 18,Pune,"Python, Statistics, Pandas",6.9,0,2026-08-20
+Data Scientist,Company 2,Delhi NCR,"Machine Learning, Pandas, Statistics, Python, Deep Learning",13.1,2,2026-10-22
+Data Analyst,Company 22,Delhi NCR,"Python, Excel, Power BI, SQL",3.6,0,2026-08-29
+Data Analyst,Company 26,Bengaluru,"Statistics, Python, Tableau, Excel",7.8,3,2026-06-10
+Data Engineer,Company 55,Delhi NCR,"SQL, AWS, Spark, ETL, Python",19.0,5,2026-03-04
+ML Engineer,Company 7,Hyderabad,"Python, Git, Machine Learning, AWS, Deep Learning",12.2,1,2026-08-12
+Data Scientist,Company 60,Delhi NCR,"Python, SQL, Machine Learning",8.9,0,2026-05-13
+Data Analyst,Company 22,Delhi NCR,"SQL, Python, Statistics",6.8,2,2026-07-14
+ML Engineer,Company 56,Chennai,"Machine Learning, Git, Docker, Python, Deep Learning",16.6,3,2026-07-31
+Data Engineer,Company 18,Hyderabad,"SQL, ETL, Python, Spark, AWS",17.9,5,2026-09-05
+Data Scientist,Company 36,Chennai,"Machine Learning, Deep Learning, Python",14.7,3,2026-04-16
+Data Analyst,Company 43,Chennai,"Power BI, SQL, Excel",4.3,0,2026-07-17
+Data Scientist,Company 49,Hyderabad,"Python, Machine Learning, SQL, Pandas",15.0,3,2026-03-20
+BI Developer,Company 29,Mumbai,"Power BI, ETL, Tableau",11.7,4,2026-07-24
+Data Scientist,Company 56,Mumbai,"Machine Learning, Statistics, SQL",12.6,2,2026-03-17
+Data Engineer,Company 58,Pune,"Docker, SQL, Python",6.4,0,2026-01-15
+Data Engineer,Company 23,Pune,"ETL, AWS, Spark, Python, SQL",6.5,0,2026-07-23
+BI Developer,Company 24,Bengaluru,"Excel, Tableau, SQL, Power BI",7.4,2,2026-07-15
+Data Engineer,Company 39,Hyderabad,"Spark, Python, AWS",9.1,1,2026-09-10
+BI Developer,Company 8,Bengaluru,"SQL, ETL, Power BI, Excel",8.2,1,2026-10-22
+ML Engineer,Company 15,Mumbai,"Python, AWS, Git",13.9,2,2026-07-27
+Data Engineer,Company 11,Chennai,"SQL, Python, Spark, ETL",8.6,1,2026-05-28
+BI Developer,Company 48,Hyderabad,"ETL, SQL, Excel, DAX",14.7,5,2026-05-03
+Data Scientist,Company 58,Pune,"Deep Learning, Python, SQL, Pandas",12.3,3,2026-01-07
+Data Engineer,Company 11,Delhi NCR,"Spark, SQL, Python, AWS",7.8,0,2026-01-05
+BI Developer,Company 31,Bengaluru,"DAX, Excel, SQL, Power BI",6.1,1,2026-01-09
+BI Developer,Company 20,Delhi NCR,"Tableau, Power BI, Excel, SQL, ETL",5.4,0,2026-09-09
+ML Engineer,Company 53,Hyderabad,"Deep Learning, Docker, Git, Machine Learning, AWS",8.0,0,2026-06-20
+BI Developer,Company 27,Chennai,"Excel, DAX, SQL, Power BI, ETL",7.6,1,2026-03-14
+ML Engineer,Company 48,Bengaluru,"Python, Machine Learning, Docker, AWS",9.7,1,2026-07-13
+Data Analyst,Company 17,Delhi NCR,"Statistics, Tableau, Power BI, Python",5.1,1,2026-06-19
+Data Engineer,Company 54,Mumbai,"AWS, Spark, ETL, SQL, Docker",11.1,3,2026-08-21
+BI Developer,Company 30,Delhi NCR,"Tableau, SQL, Excel, Power BI",6.4,1,2026-05-29
+BI Developer,Company 52,Hyderabad,"ETL, Power BI, Tableau, Excel, DAX",4.8,0,2026-01-21
+Data Scientist,Company 1,Pune,"Pandas, Python, Deep Learning, SQL",11.3,2,2026-01-01
+Data Analyst,Company 6,Delhi NCR,"Excel, Python, Tableau, Power BI",5.0,1,2026-04-11
+Data Engineer,Company 16,Delhi NCR,"SQL, Spark, Python, Docker, AWS",13.3,3,2026-08-05
+Data Engineer,Company 37,Pune,"Spark, Docker, ETL",9.6,1,2026-06-15
+BI Developer,Company 27,Mumbai,"ETL, Power BI, Tableau",6.5,1,2026-06-06
+Data Analyst,Company 7,Chennai,"Tableau, Power BI, Excel, Statistics",8.8,4,2026-06-10
+BI Developer,Company 27,Pune,"ETL, Tableau, DAX, Power BI, Excel",12.9,5,2026-10-14
+Data Analyst,Company 9,Mumbai,"SQL, Excel, Python, Statistics",7.7,3,2026-10-17
+ML Engineer,Company 30,Mumbai,"Docker, Machine Learning, Git",8.5,0,2026-01-28
+Data Analyst,Company 53,Hyderabad,"Python, SQL, Statistics",4.4,0,2026-06-19
+Data Analyst,Company 34,Chennai,"Statistics, Tableau, SQL",5.5,1,2026-09-11
+Data Scientist,Company 47,Bengaluru,"Deep Learning, SQL, Machine Learning",13.2,2,2026-11-16
+Data Scientist,Company 34,Bengaluru,"Python, Deep Learning, SQL",7.2,0,2026-02-23
+Data Engineer,Company 60,Bengaluru,"ETL, AWS, Docker",6.7,0,2026-09-05
+Data Scientist,Company 28,Chennai,"Pandas, Machine Learning, Statistics",8.3,0,2026-04-05
+Data Scientist,Company 31,Hyderabad,"Deep Learning, SQL, Pandas, Machine Learning, Python",16.7,5,2026-02-21
+BI Developer,Company 30,Pune,"Tableau, ETL, DAX, Power BI",6.4,0,2026-03-17
+Data Analyst,Company 3,Delhi NCR,"Power BI, SQL, Statistics, Tableau",6.9,2,2026-11-14
+Data Engineer,Company 18,Bengaluru,"Spark, Python, AWS",19.1,5,2026-07-03
+BI Developer,Company 42,Chennai,"Power BI, Tableau, DAX, Excel, SQL",6.9,1,2026-10-16
+ML Engineer,Company 60,Pune,"Git, Machine Learning, Deep Learning, Docker",11.1,2,2026-11-27
+Data Engineer,Company 9,Delhi NCR,"AWS, ETL, Python, Spark",10.2,2,2026-10-25
+ML Engineer,Company 15,Bengaluru,"AWS, Docker, Python, Git, Deep Learning",11.4,1,2026-09-13
+Data Engineer,Company 49,Pune,"Python, Docker, SQL, AWS",16.7,4,2026-02-01
+BI Developer,Company 39,Delhi NCR,"SQL, ETL, Excel, Power BI",11.4,3,2026-03-31
+ML Engineer,Company 41,Mumbai,"Git, Docker, AWS",11.0,1,2026-04-11
+ML Engineer,Company 28,Mumbai,"Docker, Deep Learning, Machine Learning, Python",12.0,1,2026-04-09
+Data Analyst,Company 24,Pune,"SQL, Statistics, Excel, Tableau, Python",4.4,0,2026-02-06
+ML Engineer,Company 54,Chennai,"Git, AWS, Docker",11.1,1,2026-08-31
+BI Developer,Company 28,Delhi NCR,"Tableau, Excel, Power BI, SQL",12.6,5,2026-02-06
+BI Developer,Company 8,Pune,"Power BI, Excel, Tableau",5.2,0,2026-11-04
+BI Developer,Company 46,Hyderabad,"SQL, Power BI, Tableau, Excel",9.9,4,2026-03-22
+ML Engineer,Company 26,Mumbai,"AWS, Git, Machine Learning",11.1,2,2026-02-26
+BI Developer,Company 17,Chennai,"Tableau, SQL, Excel, Power BI",11.0,4,2026-01-31
+Data Scientist,Company 32,Bengaluru,"Pandas, Machine Learning, Python",11.0,1,2026-10-16
+BI Developer,Company 9,Hyderabad,"SQL, Tableau, ETL, Power BI, DAX",14.1,5,2026-02-23
+Data Analyst,Company 20,Chennai,"Tableau, Excel, Python, Statistics",8.2,5,2026-01-29
+Data Analyst,Company 36,Pune,"Tableau, Statistics, Power BI",3.6,0,2026-07-13
+Data Scientist,Company 8,Mumbai,"Deep Learning, Statistics, SQL, Python",21.0,5,2026-07-08
+ML Engineer,Company 15,Bengaluru,"Deep Learning, Docker, Python",11.2,1,2026-04-27
+Data Engineer,Company 5,Bengaluru,"ETL, Docker, SQL, AWS, Spark",6.3,0,2026-04-03
+ML Engineer,Company 9,Mumbai,"Deep Learning, Git, Machine Learning",12.6,2,2026-03-04
+Data Analyst,Company 46,Delhi NCR,"Python, Tableau, Excel",10.9,5,2026-04-23
+Data Engineer,Company 21,Delhi NCR,"Spark, Docker, ETL, AWS, SQL",11.0,2,2026-02-23
+Data Analyst,Company 14,Chennai,"Power BI, Tableau, Statistics, Excel",4.8,0,2026-09-24
+Data Scientist,Company 47,Chennai,"Deep Learning, Pandas, SQL, Python",11.8,3,2026-05-01
+Data Engineer,Company 18,Mumbai,"AWS, SQL, ETL, Python, Docker",10.4,2,2026-02-13
+Data Analyst,Company 25,Pune,"Tableau, Power BI, Statistics, SQL",7.4,4,2026-04-16
+Data Engineer,Company 3,Mumbai,"Docker, AWS, SQL",11.8,2,2026-01-14
+BI Developer,Company 47,Mumbai,"Tableau, Excel, Power BI, SQL",9.9,3,2026-08-07
+Data Analyst,Company 28,Mumbai,"Tableau, Power BI, Python",10.6,5,2026-09-23
+ML Engineer,Company 59,Bengaluru,"Docker, Git, Machine Learning",10.0,1,2026-05-21
+Data Analyst,Company 3,Mumbai,"Tableau, Python, Statistics",8.1,4,2026-05-18
+ML Engineer,Company 55,Chennai,"AWS, Python, Git, Machine Learning, Deep Learning",12.8,2,2026-01-09
+Data Engineer,Company 41,Mumbai,"AWS, SQL, Spark",14.8,5,2026-01-30
+BI Developer,Company 29,Chennai,"Tableau, Excel, ETL",5.3,0,2026-05-22
+ML Engineer,Company 15,Bengaluru,"Machine Learning, Git, AWS, Python",9.1,0,2026-04-05
+BI Developer,Company 4,Delhi NCR,"Excel, Tableau, SQL, ETL",8.4,1,2026-05-12
+Data Analyst,Company 7,Bengaluru,"Python, Tableau, SQL, Statistics, Power BI",7.6,3,2026-02-27
+BI Developer,Company 54,Delhi NCR,"Power BI, ETL, Tableau",9.9,3,2026-11-25
+Data Engineer,Company 22,Pune,"Python, SQL, Spark, AWS",14.4,3,2026-07-11
+Data Engineer,Company 19,Chennai,"ETL, SQL, Python, AWS",8.2,0,2026-01-14
+Data Analyst,Company 43,Delhi NCR,"Excel, Python, Tableau, SQL, Statistics",3.8,0,2026-11-29
+Data Analyst,Company 55,Mumbai,"Excel, Tableau, Power BI",4.7,0,2026-11-07
+Data Engineer,Company 54,Mumbai,"ETL, Docker, AWS, Python, Spark",8.4,1,2026-05-05
+ML Engineer,Company 48,Bengaluru,"Deep Learning, Machine Learning, Docker",16.3,3,2026-08-16
+Data Engineer,Company 39,Chennai,"SQL, Spark, Docker, Python",16.1,5,2026-08-03
+Data Scientist,Company 51,Hyderabad,"SQL, Pandas, Deep Learning, Statistics, Python",11.3,2,2026-03-02
+Data Analyst,Company 41,Chennai,"Power BI, Tableau, Excel, Python",11.2,5,2026-08-21
+Data Analyst,Company 48,Bengaluru,"SQL, Power BI, Python",8.6,5,2026-01-18
+Data Engineer,Company 33,Mumbai,"Docker, Python, SQL",10.3,1,2026-08-05
+ML Engineer,Company 8,Hyderabad,"Docker, AWS, Machine Learning",14.8,2,2026-06-22
+BI Developer,Company 59,Pune,"Excel, SQL, ETL, DAX, Power BI",13.7,5,2026-08-12
+ML Engineer,Company 10,Bengaluru,"Git, Machine Learning, AWS, Deep Learning",8.9,0,2026-07-09
+Data Engineer,Company 50,Bengaluru,"Spark, AWS, Python, Docker",9.9,2,2026-09-10
+ML Engineer,Company 21,Pune,"AWS, Git, Docker",12.2,2,2026-04-02
+Data Scientist,Company 37,Mumbai,"Deep Learning, SQL, Statistics",11.2,2,2026-06-27
+ML Engineer,Company 29,Chennai,"Python, Deep Learning, AWS",22.3,5,2026-05-28
+ML Engineer,Company 36,Mumbai,"Python, Machine Learning, Deep Learning, Git, Docker",11.8,1,2026-01-15
+BI Developer,Company 32,Bengaluru,"Excel, ETL, Power BI",5.5,0,2026-05-25
+BI Developer,Company 59,Bengaluru,"ETL, DAX, Power BI, Excel",9.3,2,2026-03-03
+Data Engineer,Company 47,Delhi NCR,"AWS, Spark, SQL, Docker",9.4,2,2026-07-01
+Data Analyst,Company 30,Delhi NCR,"Excel, SQL, Python, Tableau, Statistics",7.0,2,2026-02-07
